@@ -1,0 +1,32 @@
+.res-nav {
+    display: flex;
+    right: 0%;
+    position: absolute;
+    background-color: white;
+    width: 100%;
+    z-index: 2;
+    bottom: 0;
+    height: calc(100vh - 100px);
+    flex-wrap: nowrap;
+    flex-direction: column;
+    justify-content: flex-end;
+    box-sizing: border-box;
+    padding: 16px;
+    padding-bottom: 32px;
+}
+
+.res-nav ul {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: 24px;
+    list-style: none;
+}
+
+.res-nav ul li {
+    color: #232323;
+    font-family: "AtypTrial-medium";
+    font-size: 56px;
+    font-style: normal;
+    letter-spacing: -1.12px;
+}
