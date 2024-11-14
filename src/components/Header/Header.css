@@ -33,7 +33,7 @@
 
 .def-nav ul li {
     font-family: 'AtypTrial-regular';
-    font-size: 16px;
+    font-size: 1rem;
     font-style: normal;
     font-weight: 400;
     line-height: 150%;
@@ -88,7 +88,7 @@
     flex-wrap: nowrap;
     color:#232323;
     font-family: "AtypTrial-regular";
-    font-size: 18px;
+    font-size: 1.125rem;
     font-style: normal;
     letter-spacing: -0.36px;
     text-transform: uppercase;

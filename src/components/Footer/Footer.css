@@ -1,0 +1,155 @@
+.footer-container {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    margin-top: 208px;
+}
+
+.footer-main {
+    display: flex;
+}
+
+.footer-title,
+.footer-navs {
+    width: 50%;
+    display: flex;
+}
+
+.footer-title {
+    flex-direction: column;
+    color: #232323;
+    font-family: "AtypTrial-medium";
+    font-size: 80px;
+    letter-spacing: -1.6px;
+}
+
+.footer-title span {
+    color: #0038FF;
+    font-family: "AtypTrial-medium";
+    text-decoration-line: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 7px;
+}
+
+.footer-navs {
+    justify-content: flex-end;
+    gap: 64px;
+}
+
+.footer-navs ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: 18px;
+}
+
+.footer-navs ul li:first-child {
+    color: #232323;
+    font-family: "AtypTrial-medium";
+    font-size: 24px;
+}
+
+.footer-navs ul li {
+    font-family: "AtypTrial-regular";
+    font-size: 16px;
+    letter-spacing: -0.32px;
+}
+
+.footer-navs ul li a{
+    color: #454545;
+}
+
+.contact-ul li:first-child {
+    color: #232323;
+    font-family: "AtypTrial-medium";
+    font-size: 24px;
+    text-decoration-line: none;
+}
+
+.contact-ul li {
+    color: #454545;
+    text-decoration-line: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 7px;
+}
+
+.foooter-logo {
+    display: flex;
+    margin: 64px 0px 80px 0px;
+}
+
+.foooter-logo img {
+    width: 119.211px;
+    height: 120px;
+}
+
+.footer-buttom {
+    display: flex;
+    height: 80px;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid silver;
+}
+
+.owner {
+    color: #454545;
+    font-family: "AtypTrial-regular";
+    font-size: 14px;
+}
+
+.up-btn {
+    color:#454545;
+    font-family: "AtypTrial-regular";
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+}
+
+.stand-for{
+    color: #454545;
+    font-family: "AtypTrial-regular";
+    font-size: 14px;
+}
+
+.stand-for b{
+    font-family: "AtypTrial-medium";
+}
+
+@media (max-width:992px) {
+    .footer-container{
+        margin-top: 64px;
+    }
+    .footer-main{
+        flex-direction: column;
+        gap: 56px;
+    }
+
+    .footer-title{
+        width: 100%;
+        font-size: 44px;
+    }
+    .footer-title span {
+        width: 100%;
+        font-size: 44px;
+        text-decoration: none;
+    }
+
+    .footer-navs{
+        width: 100%;
+        justify-content: flex-start;
+        flex-wrap: wrap;
+        gap: 32px;
+    }
+    .foooter-logo{
+        margin-bottom: 56px;
+    }
+    .footer-buttom{
+        height: 48px;
+    }
+    .up-btn{
+        display: none;
+    }
+}

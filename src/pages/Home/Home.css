@@ -1,0 +1,46 @@
+.studio-based {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    margin: 32px 0px;
+}
+
+.studio-based h1,
+span {
+    color: #232323;
+    font-family: "AtypTrial-regular";
+    font-size: 5rem;
+    font-style: normal;
+    letter-spacing: -1.6px;
+}
+
+.studio-based span {
+    font-family: "AtypTrial-medium";
+    color: #0038FF;
+    margin-bottom: 8px;
+}
+
+.studio-based p {
+    max-width: 458px;
+    color:  #232323;
+    font-family: "AtypTrial-regular";
+    font-size: 1rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 120%;
+}
+@media (max-width:992px) {
+    .studio-based{
+        margin: 0;
+        margin-top: 64px;
+        margin-bottom: 20px;
+    }
+	.studio-based h1{
+        max-width: 320px;
+        align-self: stretch;
+		font-size: 2.75rem;
+	}
+    .studio-based span{
+        font-size: 2.75rem;
+    }
+}

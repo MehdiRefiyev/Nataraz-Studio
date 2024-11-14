@@ -1,3 +1,7 @@
+html{
+    scroll-behavior: smooth;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -10,11 +14,15 @@ a {
 
 /* 100: Thin
 200: Extra Light (Ultra Light)
-500: Medium
 600: Semi-Bold (Demi-Bold)
-700: Bold
 800: Extra Bold (Ultra Bold)
 900: Black (Heavy) */
+
+
+@font-face {
+    font-family: 'AtypTrial-bold'; /*700: Medium*/
+    src: url('./assets/fonts/AtypDisplayTRIAL-Bold-BF65727125c8d1d.otf') format('truetype');
+}
 
 @font-face {
     font-family: 'AtypTrial-medium'; /*500: Medium*/
