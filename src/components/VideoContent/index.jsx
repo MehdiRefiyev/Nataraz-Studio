@@ -1,6 +1,6 @@
 import React, { useContext } from 'react'
 import { DataContext } from '../../api-context/DataContext';
-import '../VideoContent/VideoContent.css'
+import styles from'../VideoContent/VideoContent.module.css'
 
 import natarazVideoFake from '../../assets/video/natarazVideo.mp4';
 
@@ -12,7 +12,7 @@ export function VideoContent() {
 
     return (
 
-        <div className='video-container'>
+        <div className={styles.videoContainer}>
 
             {
                 loading === false ? (

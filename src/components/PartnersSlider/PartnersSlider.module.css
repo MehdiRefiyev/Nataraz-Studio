@@ -1,5 +1,5 @@
 /* Parent container for the slider */
-.slider-container {
+.sliderContainer {
     /* position: absolute; */
     width: 100%;
     overflow: hidden;
@@ -13,9 +13,9 @@
     gap: 50px;
 }
 
-.slider-title {
+.sliderTitle {
     max-width: 222px;
-    color:  #3D3D3D;
+    color: #3D3D3D;
     text-align: center;
     font-family: "AtypTrial-light";
     font-size: 16px;
@@ -23,7 +23,7 @@
 }
 
 /* Container for the slides that moves */
-.slide-track {
+.slideTrack {
     display: flex;
 }
 
@@ -37,22 +37,24 @@
 }
 
 /* Content of each slide */
-.slide-content {
+.slideContent {
     display: flex;
     align-items: center;
     height: 100%;
     gap: 13px;
 }
-.slide-logo-area{
+
+.slideLogoArea {
     height: 50px;
     width: 50px;
 }
-.slide-logo-area img{
+
+.slideLogoArea img {
     width: 100%;
     height: 100%;
 }
 
-.partner-name{
+.partnerName {
     color: #6D6D6D;
     font-family: "AtypTrial-bold";
     font-size: 36px;
@@ -62,16 +64,17 @@
 
 
 @media (max-width:992px) {
-    .slider-container {
+    .sliderContainer {
         margin-top: 64px;
         margin-bottom: 109px;
     }
-    .slide-logo-area{
-       height: 45px;
-       width: 45px;
+
+    .slideLogoArea {
+        height: 45px;
+        width: 45px;
     }
 
-    .partner-name{
+    .partnerName {
         font-size: 28px;
     }
 }

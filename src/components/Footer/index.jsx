@@ -1,5 +1,5 @@
 import React from 'react'
-import "../Footer/Footer.css"
+import styles from "../Footer/Footer.module.css"
 
 import footerLogo from '../../assets/images/png/footerLogo.png'
 
@@ -8,15 +8,15 @@ import { NavLink } from 'react-router-dom'
 
 export default function Footer() {
   return (
-    <div className='footer-container'>
-        <div className='footer-main'>
-            <div className='footer-title'>
+    <div className={styles.footerContainer}>
+        <div className={styles.footerMain}>
+            <div className={styles.footerTitle}>
                 Have a project? 
                 <span>
                     Let’s work
                 </span>
             </div>
-            <div className='footer-navs'>
+            <div className={styles.footerNavs}>
                 <ul>
                     <li>Sitemap</li>
                     <li>
@@ -50,24 +50,30 @@ export default function Footer() {
                 </ul>
 
                 
-                <ul className='contact-ul'>
+                <ul className={styles.contactUl}>
                     <li>Contact</li>
                     <li>example@gmail.com</li>
                     <li>+994 00 000 00 00</li>
                 </ul>
             </div>
         </div>
-        <div className='foooter-logo'>
+        <div className={styles.foooterLogo}>
             <img src={footerLogo} alt="Logo" />
         </div>
-        <div className='footer-buttom'>
-            <div className='owner'>
+        <div className={styles.footerButtom}>
+            <div className={styles.owner}>
                 © Nataraz studio 2024
             </div>
-            <div className='up-btn' onClick={() =>  window.scrollTo(0,0)}>
-                Back to top <img src={arrow}/>
+            <div className={styles.upBtn} onClick={() =>  
+                window.scrollTo({
+                    top: 0,
+                    left: 0,
+                    behavior: 'smooth', // Smooth scroll
+                })
+            }>
+                Back to top <img src={arrow} alt='arrow'/>
             </div>
-            <div className='stand-for'>
+            <div className={styles.standFor}>
                 Website by <b>SHI Studio</b>
             </div>
         </div>

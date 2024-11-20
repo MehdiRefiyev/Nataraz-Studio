@@ -1,10 +1,10 @@
-.content-container {
+.contentContainer {
     display: flex;
     align-items: flex-end;
     flex-wrap: nowrap;
 }
 
-.content-name {
+.contentName {
     height: 100px;
     display: flex;
     width: 50%;
@@ -15,14 +15,14 @@
     letter-spacing: -2.56px;
 }
 
-.content-div {
+.contentDiv {
     width: 50%;
     display: flex;
     align-items: flex-end;
     flex-wrap: nowrap;
 }
 
-.content-title {
+.contentTitle {
     max-width: 212px;
     color: #232323;
     font-family: "AtypTrial-regular";
@@ -30,7 +30,7 @@
     font-weight: 400;
 }
 
-.content-link{ 
+.contentLink{ 
     font-family: "AtypTrial-regular";
     font-size: 16px;
     font-weight: 400;
@@ -40,15 +40,22 @@
     text-underline-offset: 7px;
 }
 
+@media (max-width:1150px){
+    .contentName{
+        height: 82px;
+        font-size: 105px;
+    }
+}
+
 @media (max-width:992px) {
-    .content-title{
+    .contentTitle{
         display: none;
     }
-    .content-name{
+    .contentName{
         height: 36px;
         font-size: 48px;
     }
-    .content-link{ 
+    .contentLink{ 
         text-underline-offset: 5px;
     }
 }

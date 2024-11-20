@@ -1,18 +1,18 @@
 import React from 'react'
 import { NavLink } from 'react-router-dom'
-import "../ContentTitle/ContentTitle.css"
+import styles from "../ContentTitle/ContentTitle.module.css"
 
 export  function ContentTitle({contentName ,  navPath , navDisplay , linkName}) {
   return (
-    <div className='content-container'>
-        <h1 className='content-name'>{contentName}</h1>
+    <div className={styles.contentContainer}>
+        <h1 className={styles.contentName}>{contentName}</h1>
 
-        <div className='content-div'>
-            <p className='content-title'>
+        <div className={styles.contentDiv}>
+            <p className={styles.contentTitle}>
                 From fast-growing brands to Fortune 50’s.
             </p>
 
-            <NavLink to={navPath} className="content-link" style={{display : navDisplay}}>
+            <NavLink to={navPath} className={styles.contentLink} style={{display : navDisplay}}>
                 {linkName}
             </NavLink>
         </div>

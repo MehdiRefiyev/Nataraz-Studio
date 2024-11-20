@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import './Header.css';
+import styles from './Header.module.css';
 import { NavLink } from 'react-router-dom';
 import logo from '../../assets/images/svg/Logo.svg';
 import ToggleNav from '../../ui-components/ToggleNav';
@@ -17,14 +17,14 @@ export default function Header() {
     }
 
     return (
-        <div className='header'>
-            <div className='nav-logo' onClick={closeNavbar}>
-                <NavLink to="/" className='logo-a'>
+        <div className={styles.header}>
+            <div className={styles.navLogo} onClick={closeNavbar}>
+                <NavLink to="/" className={styles.logoA}>
                     <img src={logo} alt="Company logo" />
                 </NavLink>
             </div>
 
-            <nav className='def-nav'>
+            <nav className={styles.defNav}>
                 <ul>
                     <li>
                         <NavLink to="/works">Works</NavLink>
@@ -41,13 +41,13 @@ export default function Header() {
                 </ul>
             </nav>
 
-            <NavLink to="/contact" className="btnNav">
+            <NavLink to="/contact" className={styles.btnNav}>
                 I have a project
             </NavLink>
 
             <div
-                id='resNav-Menu'
-                className={isOpen ? 'menu-btn-close' : 'menu-btn-open'}
+                id={styles.resNavMenu} 
+                className={isOpen ? styles.menuBtnClose : styles.menuBtnOpen}
                 onClick={toggleNavbar}
             >
                 Menu

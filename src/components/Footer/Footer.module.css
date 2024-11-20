@@ -1,21 +1,21 @@
-.footer-container {
+.footerContainer {
     display: flex;
     flex-direction: column;
     flex-wrap: nowrap;
     margin-top: 208px;
 }
 
-.footer-main {
+.footerMain {
     display: flex;
 }
 
-.footer-title,
-.footer-navs {
+.footerTitle,
+.footerNavs {
     width: 50%;
     display: flex;
 }
 
-.footer-title {
+.footerTitle {
     flex-direction: column;
     color: #232323;
     font-family: "AtypTrial-medium";
@@ -23,7 +23,7 @@
     letter-spacing: -1.6px;
 }
 
-.footer-title span {
+.footerTitle span {
     color: #0038FF;
     font-family: "AtypTrial-medium";
     text-decoration-line: underline;
@@ -31,12 +31,12 @@
     text-underline-offset: 7px;
 }
 
-.footer-navs {
+.footerNavs {
     justify-content: flex-end;
     gap: 64px;
 }
 
-.footer-navs ul {
+.footerNavs ul {
     list-style: none;
     display: flex;
     flex-direction: column;
@@ -44,47 +44,47 @@
     gap: 18px;
 }
 
-.footer-navs ul li:first-child {
+.footerNavs ul li:first-child {
     color: #232323;
     font-family: "AtypTrial-medium";
     font-size: 24px;
 }
 
-.footer-navs ul li {
+.footerNavs ul li {
     font-family: "AtypTrial-regular";
     font-size: 16px;
     letter-spacing: -0.32px;
 }
 
-.footer-navs ul li a{
+.footerNavs ul li a{
     color: #454545;
 }
 
-.contact-ul li:first-child {
+.contactUl li:first-child {
     color: #232323;
     font-family: "AtypTrial-medium";
     font-size: 24px;
     text-decoration-line: none;
 }
 
-.contact-ul li {
+.contactUl li {
     color: #454545;
     text-decoration-line: underline;
     text-decoration-thickness: 1px;
     text-underline-offset: 7px;
 }
 
-.foooter-logo {
+.foooterLogo {
     display: flex;
     margin: 64px 0px 80px 0px;
 }
 
-.foooter-logo img {
+.foooterLogo img {
     width: 119.211px;
     height: 120px;
 }
 
-.footer-buttom {
+.footerButtom {
     display: flex;
     height: 80px;
     justify-content: space-between;
@@ -98,7 +98,7 @@
     font-size: 14px;
 }
 
-.up-btn {
+.upBtn {
     color:#454545;
     font-family: "AtypTrial-regular";
     font-size: 14px;
@@ -108,48 +108,48 @@
     cursor: pointer;
 }
 
-.stand-for{
+.standFor{
     color: #454545;
     font-family: "AtypTrial-regular";
     font-size: 14px;
 }
 
-.stand-for b{
+.standFor b{
     font-family: "AtypTrial-medium";
 }
 
 @media (max-width:992px) {
-    .footer-container{
+    .footerContainer{
         margin-top: 64px;
     }
-    .footer-main{
+    .footerMain{
         flex-direction: column;
         gap: 56px;
     }
 
-    .footer-title{
+    .footerTitle{
         width: 100%;
         font-size: 44px;
     }
-    .footer-title span {
+    .footerTitle span {
         width: 100%;
         font-size: 44px;
         text-decoration: none;
     }
 
-    .footer-navs{
+    .footerNavs{
         width: 100%;
         justify-content: flex-start;
         flex-wrap: wrap;
         gap: 32px;
     }
-    .foooter-logo{
+    .foooterLogo{
         margin-bottom: 56px;
     }
-    .footer-buttom{
+    .footerButtom{
         height: 48px;
     }
-    .up-btn{
+    .upBtn{
         display: none;
     }
 }

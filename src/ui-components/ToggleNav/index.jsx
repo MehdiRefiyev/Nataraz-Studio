@@ -1,11 +1,11 @@
 import React from 'react'
 import { NavLink } from 'react-router-dom'
-import './ToggleNav.css';
+import styles from './ToggleNav.module.css';
 
 
 export default function ToggleNav({toggle}) {    
     return (
-        <div className='res-nav'>
+        <div className={styles.resNav}>
             <ul>
                 <li>
                     <NavLink to="/works" onClick = {toggle}>Works</NavLink>

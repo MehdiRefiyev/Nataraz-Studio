@@ -1,4 +1,4 @@
-.video-container{
+.videoContainer{
     width: 100%;
     display: flex;
     max-height: 783px;
@@ -7,7 +7,7 @@
     align-items: center;
     justify-content: center;
 }
-.video-container video {
+.videoContainer video {
     height: 100%;
     object-fit: cover; 
     max-width: 100%;    

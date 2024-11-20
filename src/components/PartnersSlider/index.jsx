@@ -1,7 +1,7 @@
 import React, { useContext } from 'react'
 import { DataContext } from '../../api-context/DataContext';
 import { motion } from 'framer-motion';
-import '../PartnersSlider/PartnersSlider.css';
+import styles from '../PartnersSlider/PartnersSlider.module.css';
 
 import logo1 from '../../assets/images/svg/Logomark-1.svg';
 import logo2 from '../../assets/images/svg/Logomark-2.svg';
@@ -26,9 +26,9 @@ export function PartnersSlider() {
     const dupFake = [...fakeData, ...fakeData ];
 
     return (
-        <div className="slider-container">
+        <div className={styles.sliderContainer}>
 
-            <h2 className='slider-title'>Trusted by enterprises all over the world</h2>
+            <h2 className={styles.sliderTitle}>Trusted by enterprises all over the world</h2>
 
             <motion.div
                 animate={{
@@ -39,7 +39,7 @@ export function PartnersSlider() {
                         repeat: Infinity,
                     },
                 }}
-                className="slide-track"
+                className={styles.slideTrack}
             >
                 {
                      loading ===  true ? ( //helelik bura true qalsin api duzeltenden sora false gebul elemelidi
@@ -47,12 +47,12 @@ export function PartnersSlider() {
                         partners === undefined ?
 
                         dupFake.map((slide, index) => (
-                            <a href={slide.link} key={index} className="slide" style={{ width: `${100 / fakeData.length}%` }}>
-                                <div className="slide-content">
-                                    <div className='slide-logo-area'>
+                            <a href={slide.link} key={index} className={styles.slide} style={{ width: `${100 / fakeData.length}%` }}>
+                                <div className={styles.slideContent}>
+                                    <div className={styles.slideLogoArea}>
                                         <img src={slide.logo} alt='partner logo' />
                                     </div>
-                                    <h1 className='partner-name'> 
+                                    <h1 className={styles.partnerName}> 
                                         {slide.title}
                                     </h1>
                                 </div>
@@ -63,12 +63,12 @@ export function PartnersSlider() {
                         :
 
                         duplicatedArray.map((slide, index) => (
-                            <a href={slide.link} key={index} className="slide" style={{ width: `${100 / partners.length}%` }}>
-                                <div className="slide-content">
-                                    <div className='slide-logo-area'>
+                            <a href={slide.link} key={index} className={styles.slide} style={{ width: `${100 / partners.length}%` }}>
+                                <div className={styles.slideContent} >
+                                    <div className={styles.slideLogoArea}>
                                         <img src={slide.logo} alt='partner logo'/>
                                     </div>
-                                    <h1 className='partner-name'> 
+                                    <h1 className={styles.partnerName}> 
                                         {slide.title}
                                     </h1>
                                 </div>
@@ -80,12 +80,12 @@ export function PartnersSlider() {
                     (
                         dupFake.map((slide, index) => (
 
-                            <a href={slide.link} key={index} className="slide" style={{ width: `${100 / fakeData.length}%` }}>
-                                <div className="slide-content">
-                                    <div className='slide-logo-area'>
+                            <a href={slide.link} key={index} className={styles.slide} style={{ width: `${100 / fakeData.length}%` }}>
+                                <div className={styles.slideContent}>
+                                    <div className={styles.slideLogoArea}>
                                         <img src={slide.logo} alt="partner icon" />
                                     </div>
-                                    <h1 className='partner-name'> 
+                                    <h1 className={styles.partnerName}> 
                                         {slide.title}
                                     </h1>
                                 </div>

@@ -1,4 +1,4 @@
-.res-nav {
+.resNav {
     display: flex;
     right: 0%;
     position: absolute;
@@ -15,15 +15,15 @@
     padding-bottom: 32px;
 }
 
-.res-nav ul {
+.resNav ul {
     display: flex;
     flex-direction: column;
     flex-wrap: nowrap;
-    gap: 24px;
+    gap: 14px;
     list-style: none;
 }
 
-.res-nav ul li {
+.resNav ul li {
     color: #232323;
     font-family: "AtypTrial-medium";
     font-size: 3.5rem;

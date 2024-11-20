@@ -6,23 +6,23 @@
     flex-wrap: nowrap;
 }
 
-.nav-logo {
+.navLogo {
     width: 58.5px;
     height: 56px;
 }
 
-.nav-logo .logo-a {
+.navLogo .logoA {
     display: flex;
     width: 100%;
     height: 100%;
 }
 
-.nav-logo .logo-a img {
+.navLogo .logoA img {
     width: 100%;
     height: 100%;
 }
 
-.def-nav ul {
+.defNav ul {
     list-style: none;
     display: flex;
     gap: 56px;
@@ -31,7 +31,7 @@
 }
 
 
-.def-nav ul li {
+.defNav ul li {
     font-family: 'AtypTrial-regular';
     font-size: 1rem;
     font-style: normal;
@@ -39,7 +39,7 @@
     line-height: 150%;
 }
 
-.def-nav ul li a {
+.defNav ul li a {
     display: flex;
     height: 100%;
     width: 100%;
@@ -47,7 +47,7 @@
     /* Make sure to position the pseudo-element relative to the link */
 }
 
-.def-nav ul li a::after {
+.defNav ul li a::after {
     content: '';
     position: absolute;
     left: 0;
@@ -59,7 +59,7 @@
     transition: opacity 0.3s ease;
 }
 
-.def-nav ul li a:hover::after {
+.defNav ul li a:hover::after {
     opacity: 1;
 }
 
@@ -81,7 +81,7 @@
 
 /*responsive header*/
 
-.menu-btn-open , .menu-btn-close {
+.menuBtnOpen , .menuBtnClose {
     display: none;
     align-items: center;
     gap: 4px;
@@ -95,7 +95,7 @@
     cursor: pointer;
     transition: all 0.3s ease;
 }
-.menu-btn-open::after{
+.menuBtnOpen::after{
     content: "";
     width: 18px;
     height: 18px;
@@ -106,7 +106,7 @@
     bottom: 2px;
 }
 
-.menu-btn-close::after{
+.menuBtnClose::after{
     content: "";
     width: 18px;
     height: 18px;
@@ -123,11 +123,11 @@
         display: none;
     }
 
-    .def-nav {
+    .defNav {
         display: none;
     }
 
-    #resNav-Menu{
+    #resNavMenu{
         display: flex;
     }
 }
