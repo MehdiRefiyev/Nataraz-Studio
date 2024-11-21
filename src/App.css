@@ -5,6 +5,7 @@ body {
 .appContainer{
     max-width: 1392px;
     margin: 0 auto;
+    position: relative;
 }
 
 @media (max-width:992px) {
