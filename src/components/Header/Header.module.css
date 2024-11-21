@@ -6,9 +6,13 @@
     flex-wrap: nowrap;
 }
 
-.navLogo {
+.navLogo , .navLogoSecond {
     width: 58.5px;
     height: 56px;
+}
+
+.navLogoSecond{
+    display: none;
 }
 
 .navLogo .logoA {
@@ -18,6 +22,17 @@
 }
 
 .navLogo .logoA img {
+    width: 100%;
+    height: 100%;
+}
+
+.navLogoSecond .logoA {
+    display: flex;
+    width: 100%;
+    height: 100%;
+}
+
+.navLogoSecond .logoA img {
     width: 100%;
     height: 100%;
 }
@@ -129,5 +144,13 @@
 
     #resNavMenu{
         display: flex;
+    }
+
+    .navLogoSecond{
+        display: block;
+    }
+
+    .navLogo{
+        display: none;
     }
 }

@@ -8,17 +8,40 @@ export default function Header() {
     const [isOpen, setIsOpen] = useState(false);
 
     const toggleNavbar = () => {
+        const appContainer = document.body.querySelector('.appContainer');
+
+        if (appContainer instanceof HTMLElement) {
+            appContainer.style.height = isOpen ? 'fit-content' : '100vh';
+            appContainer.style.overflow = isOpen ? 'visible' : 'hidden';
+        }
+
         setIsOpen(!isOpen);
-        document.body.style.overflow = isOpen ? 'visible' : 'hidden';
     };
 
     const closeNavbar = () => {
-        setIsOpen(false);
+
+        if (isOpen) {
+
+            const appContainer = document.body.querySelector('.appContainer');
+
+            if (appContainer instanceof HTMLElement) {
+                appContainer.style.height = isOpen ? 'fit-content' : '100vh';
+                appContainer.style.overflow = isOpen ? 'visible' : 'hidden';
+            }
+
+            setIsOpen(false);
+        }
     }
 
     return (
         <div className={styles.header}>
-            <div className={styles.navLogo} onClick={closeNavbar}>
+            <div className={styles.navLogo}>
+                <NavLink to="/" className={styles.logoA}>
+                    <img src={logo} alt="Company logo" />
+                </NavLink>
+            </div>
+
+            <div className={styles.navLogoSecond} onClick={closeNavbar}>
                 <NavLink to="/" className={styles.logoA}>
                     <img src={logo} alt="Company logo" />
                 </NavLink>
@@ -46,7 +69,7 @@ export default function Header() {
             </NavLink>
 
             <div
-                id={styles.resNavMenu} 
+                id={styles.resNavMenu}
                 className={isOpen ? styles.menuBtnClose : styles.menuBtnOpen}
                 onClick={toggleNavbar}
             >
