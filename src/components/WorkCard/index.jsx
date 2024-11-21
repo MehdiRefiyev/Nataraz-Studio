@@ -12,7 +12,7 @@ export default function WorkCard({ data }) {
             </div>
             <div className={styles.cardMain}>
                 <div className={styles.cardCategories}>
-                    {data.categories.map((item, index) => <p key={data.id + index}>{item} <span>·</span> </p>)}
+                    {data.categories.map((item, index) => <div key={data.id + index} className={styles.categoriDiv}>{item} <span>·</span></div>)}
                 </div>
                 <div className={styles.cardInfo}>
                     <h2>{data.name}</h2>

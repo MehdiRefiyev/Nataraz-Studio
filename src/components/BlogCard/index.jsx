@@ -12,7 +12,7 @@ export default function BlogCard({ data }) {
             </div>
             <div className={styles.cardMain}>
                 <div className={styles.cardCategories}>
-                    {data.categories.map((item, index) => <p key={data.id + index}>{item} <span>·</span> </p>)}
+                    {data.categories.map((item, index) => <div className={styles.categoriDiv} key={data.id + index}>{item}<span>·</span></div>)}
                 </div>
                 <div className={styles.cardInfo}>
                     <h2>{data.title}</h2>

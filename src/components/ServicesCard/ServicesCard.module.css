@@ -1,0 +1,206 @@
+.card {
+    width: 100%;
+    display: flex;
+    padding: 40px 8px;
+    justify-content: space-between;
+    box-sizing: border-box;
+    transition: background-color 0.3s ease, padding 0.3s ease;
+    border-bottom: 1px solid #B0B0B0;
+}
+
+.cardMain {
+    /* width: 90%; */
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+}
+
+.cardMain h2 {
+    color: #232323;
+    font-family: "AtypTrial-regular";
+    font-size: 48px;
+    letter-spacing: -0.96px;
+    margin-bottom: 12px;
+}
+
+.cardMain .categories {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.categories .categoriDiv {
+    color: #4F4F4F;
+    font-family: "AtypTrial-light";
+    font-size: 14px;
+    letter-spacing: -0.28px;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+}
+
+.categoriDiv span {
+    font-size: 20px;
+    margin: 0 8px;
+}
+
+.categoriDiv:last-child span {
+    display: none;
+}
+
+.cardMain p {
+    max-width: 675px;
+    color: white;
+    display: none;
+    font-family: "AtypTrial-light";
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 120%;
+    margin-top: 20px;
+}
+
+.cardBtn {
+    /* display: flex; */
+    justify-content: center;
+    display: none;
+}
+
+.cardBtn img {
+    height: 24px;
+    width: 24px;
+}
+
+.card:hover {
+    background-color: #0038FF;
+    padding: 40px 48px;
+}
+
+.card:hover .cardMain h2 {
+    color: #FFF;
+}
+
+.card:hover .cardMain p {
+    display: inline-block;
+}
+
+.card:hover .cardMain .categoriDiv {
+    color: #FFF;
+}
+
+.card:hover .cardMain .categoriDiv span {
+    color: #FFF;
+}
+
+
+@media (max-width: 992px) {
+
+    .card {
+        padding: 24px 8px;
+    }
+
+    .card:hover {
+        background-color: #0038FF;
+        padding: 24px 16px;
+    }
+
+    .cardMain {
+        width: 90%;
+    }
+
+    .cardMain h2 {
+        font-size: 32px;
+    }
+
+    .cardMain p {
+        font-size: 16px;
+    }
+
+    .cardBtn {
+        display: flex;
+    }
+
+    .cardMain .categories {
+        gap: 3px;
+    }
+
+    /*ANTI Hover css*/
+
+    .card:hover {
+        padding: 24px 8px;
+        background-color: initial;
+        /* Reset background color */
+        transition: none;
+        /* Disable transitions */
+    }
+
+    .card:hover .cardMain h2 {
+        color: initial;
+    }
+
+    .card:hover .cardMain p {
+        display: none;
+    }
+
+    .card:hover .cardMain .categoriDiv {
+        color: #4F4F4F;
+    }
+
+    .card:hover .cardMain .categoriDiv span {
+        color: initial;
+    }
+
+}
+
+/*Mobile version with click function */
+
+.activeBackground {
+    background-color: #0038FF;
+    /* New background color */
+    padding: 24px 8px 24px 16px;
+}
+
+.activeBackground:hover {
+    background-color: #0038FF;
+    padding: 24px 8px 24px 16px;
+}
+
+.cardMain h3 {
+    color: #FFF;
+    font-size: 32px;
+    font-family: "AtypTrial-regular";
+    letter-spacing: -0.96px;
+    margin-bottom: 12px;
+}
+
+.categoriDivSecond {
+    color: #FFF;
+    font-family: "AtypTrial-light";
+    font-size: 12px;
+    letter-spacing: -0.28px;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+}
+
+.categoriDivSecond span {
+    font-size: 20px;
+    margin: 0 8px;
+    color: #FFF;
+}
+
+.categoriDivSecond:last-child span {
+    display: none;
+}
+
+.cardMain h4 {
+    font-size: 16px;
+    max-width: 675px;
+    color: white;
+    display: flex;
+    font-family: "AtypTrial-light";
+    font-weight: 400;
+    line-height: 120%;
+    margin-top: 20px;
+}

@@ -6,6 +6,7 @@ import { ContentTitle } from '../../components/ContentTitle';
 import { WorkExamples } from '../../components/WorkExamples/index.tsx';     
 import AnimationWrapper from '../../ui-components/AnimationWrapper/index.tsx';
 import { BlogExamples } from '../../components/BlogExamples/index.tsx';
+import ServicesExamples from '../../components/ServicesExamples/index.jsx';
 
 function Home() {
   return (
@@ -28,6 +29,7 @@ function Home() {
         <ContentTitle contentName="Work" navPath="/works" navDisplay="flex" linkName="See all" />
         <WorkExamples />
         <ContentTitle contentName="Services" navPath="/services" navDisplay="flex" linkName="Learn more" />
+        <ServicesExamples />
         <ContentTitle contentName="Blog" navPath="/blog" navDisplay="flex" linkName="See more" />
         <BlogExamples />
       </AnimationWrapper>

@@ -3,50 +3,50 @@ import { motion } from "framer-motion";
 import styles from "./BlogExamples.module.css";
 import BlogCard from "../BlogCard";
 
-import blogImg from "../../assets/images/png/blogImg.png"
+import blogImg from "../../assets/images/png/blogImg.png";
 
 let fakeData = [
   {
-    id:1,
+    id: 1,
     image: blogImg,
-    categories: ["branding" , "Art direction"],
-    title:"card image carpa diyem",
-    link:"https://landing.ant.design/"
+    categories: ["branding", "Art direction"],
+    title: "The complete guide to cross-cultural design",
+    link: "https://landing.ant.design/",
   },
   {
-    id:2,
+    id: 2,
     image: blogImg,
-    categories: ["branding" , "Art direction"],
-    title:"card image carpa diyem",
-    link:"https://landing.ant.design/"
+    categories: ["branding", "Art direction"],
+    title: "The complete guide to cross-cultural design",
+    link: "https://landing.ant.design/",
   },
   {
-    id:3,
+    id: 3,
     image: blogImg,
-    categories: ["branding" , "Art direction"],
-    title:"card image carpa diyem",
-    link:"https://landing.ant.design/"
-  }
-]
-
-
+    categories: ["branding", "Art direction"],
+    title: "The complete guide to cross-cultural design",
+    link: "https://landing.ant.design/",
+  },
+];
 
 export function BlogExamples() {
-  // Provide the correct type for containerRef
-  const containerRef = useRef<HTMLDivElement | null>(null); 
+  const containerRef = useRef<HTMLDivElement | null>(null);
+  const cardRef = useRef<HTMLDivElement | null>(null); // Ref for the exampleCard
   const [isOverflowing, setIsOverflowing] = useState(false);
   const [dragConstraintLeft, setDragConstraintLeft] = useState(0);
 
   useEffect(() => {
     const container = containerRef.current;
-    
-    if (container) {
-      const containerWidth = container.getBoundingClientRect().width; // TypeScript now recognizes this
-      const totalWidth = 4 * 325; // 4 cards with 330px width each (adjust this as needed)
+    const exampleCard = cardRef.current;
+
+    if (container && exampleCard) {
+      const containerWidth = container.getBoundingClientRect().width;
+      const cardWidth = exampleCard.getBoundingClientRect().width; // Dynamically calculate card width
+      const totalWidth = 3 * cardWidth; // Calculate total width based on card width
 
       // Calculate dynamic drag constraints if cards overflow
       if (totalWidth > containerWidth) {
-        const dragLeft = totalWidth - containerWidth + 24 * 3;
+        const dragLeft = totalWidth - containerWidth + 24 * 2;
 
         setIsOverflowing(true);
         setDragConstraintLeft(dragLeft); // Set the dynamic left drag constraint
@@ -65,8 +65,12 @@ export function BlogExamples() {
         style={{ display: "flex" }}
       >
         {[...Array(3)].map((_, index) => (
-          <motion.div key={index} className={styles.exampleCard}>
-            <BlogCard  data={fakeData[index]} /> {/* bu props kimi gonderecek Api dan gelen data ni sora hemin props ile card icinde if else islemi gedecek ve duzqun sekilde data paylanilacaq */}
+          <motion.div
+            key={index}
+            className={styles.exampleCard}
+            ref={index === 0 ? cardRef : null} // Assign ref only to the first card
+          >
+            <BlogCard data={fakeData[index]} />
           </motion.div>
         ))}
       </motion.div>

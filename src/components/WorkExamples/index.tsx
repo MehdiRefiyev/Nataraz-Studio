@@ -3,65 +3,65 @@ import { motion } from "framer-motion";
 import styles from "./WorkExamples.module.css";
 import WorkCard from "../WorkCard";
 
-import cardImg from "../../assets/images/png/cardImg1.png"
+import cardImg from "../../assets/images/png/cardImg1.png";
 
 let fakeData = [
   {
-    id:1,
+    id: 1,
     image: cardImg,
-    categories: ["branding" , "Art direction"],
+    categories: ["branding", "Art direction"],
     name: "Solar",
     date: 2024,
-    title:"card image carpa diyem",
-    link:"https://landing.ant.design/"
+    title: "card image carpa diyem",
+    link: "https://landing.ant.design/",
   },
   {
-    id:2,
+    id: 2,
     image: cardImg,
-    categories: ["branding" , "Art direction"],
+    categories: ["branding", "Art direction"],
     name: "Solar",
     date: 2024,
-    title:"card image carpa diyem",
-    link:"https://landing.ant.design/"
+    title: "card image carpa diyem",
+    link: "https://landing.ant.design/",
   },
   {
-    id:3,
+    id: 3,
     image: cardImg,
-    categories: ["branding" , "Art direction"],
+    categories: ["branding", "Art direction"],
     name: "Solar",
     date: 2022,
-    title:"card image carpa diyem",
-    link:"https://landing.ant.design/"
+    title: "card image carpa diyem",
+    link: "https://landing.ant.design/",
   },
   {
-    id:4,
+    id: 4,
     image: cardImg,
-    categories: ["mehdi" , "Art direction"],
+    categories: ["mehdi", "Art direction"],
     name: "Solar",
     date: 2024,
-    title:"card image carpa diyem",
-    link:"https://landing.ant.design/"
-  }
-]
-
-
+    title: "card image carpa diyem",
+    link: "https://landing.ant.design/",
+  },
+];
 
 export function WorkExamples() {
-  // Provide the correct type for containerRef
-  const containerRef = useRef<HTMLDivElement | null>(null); 
+  const containerRef = useRef<HTMLDivElement | null>(null);
+  const cardRef = useRef<HTMLDivElement | null>(null); // Ref for the exampleCard
   const [isOverflowing, setIsOverflowing] = useState(false);
   const [dragConstraintLeft, setDragConstraintLeft] = useState(0);
 
   useEffect(() => {
     const container = containerRef.current;
-    
-    if (container) {
-      const containerWidth = container.getBoundingClientRect().width; // TypeScript now recognizes this
-      const totalWidth = 4 * 325; // 4 cards with 330px width each (adjust this as needed)
+    const exampleCard = cardRef.current;
+
+    if (container && exampleCard) {
+      const containerWidth = container.getBoundingClientRect().width;
+      const cardWidth = exampleCard.getBoundingClientRect().width; // Dynamically calculate card width
+      const totalWidth = 4 * cardWidth; // Calculate total width based on card width
 
       // Calculate dynamic drag constraints if cards overflow
       if (totalWidth > containerWidth) {
-        const dragLeft = totalWidth - containerWidth + 24 * 3;
+        const dragLeft = totalWidth - containerWidth + 24 * 3; // Adjust spacing dynamically
 
         setIsOverflowing(true);
         setDragConstraintLeft(dragLeft); // Set the dynamic left drag constraint
@@ -79,9 +79,13 @@ export function WorkExamples() {
         dragConstraints={isOverflowing ? { left: -dragConstraintLeft, right: 0 } : {}}
         style={{ display: "flex" }}
       >
-        {[...Array(4)].map((_, index) => (
-          <motion.div key={index} className={styles.exampleCard}>
-            <WorkCard  data={fakeData[index]} /> {/* bu props kimi gonderecek Api dan gelen data ni sora hemin props ile card icinde if else islemi gedecek ve duzqun sekilde data paylanilacaq */}
+        {fakeData.map((data, index) => (
+          <motion.div
+            key={data.id}
+            className={styles.exampleCard}
+            ref={index === 0 ? cardRef : null} // Assign ref only to the first card
+          >
+            <WorkCard data={data} />
           </motion.div>
         ))}
       </motion.div>

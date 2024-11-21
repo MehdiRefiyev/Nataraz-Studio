@@ -40,3 +40,9 @@ body {
         /* Show grabbing cursor when dragging */
     }
 }
+
+@media (max-width: 425px) {
+    .exampleCard{
+        width: 300px;
+    }
+}
