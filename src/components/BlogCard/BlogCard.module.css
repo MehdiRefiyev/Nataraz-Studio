@@ -44,7 +44,7 @@
 .cardCategories .categoriDiv {
     display: flex;
     color: #232323;
-    font-family: "AtypTrial-regular";
+    font-family: "AtypText-regular";
     font-size: 14px;
     letter-spacing: -0.28px;
     text-transform: uppercase;
@@ -68,14 +68,14 @@
 
 .cardInfo h2 {
     color: #232323;
-    font-family: "AtypTrial-regular";
+    font-family: "AtypText-regular";
     font-size: 28px;
     line-height: 120%;
 }
 
 .cardInfo p {
     color: #4F4F4F;
-    font-family: "AtypTrial-regular";
+    font-family: "AtypText-regular";
     font-size: 16px;
 }
 

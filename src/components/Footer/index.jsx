@@ -12,9 +12,7 @@ export default function Footer() {
         <div className={styles.footerMain}>
             <div className={styles.footerTitle}>
                 Have a project? 
-                <span>
-                    Let’s work
-                </span>
+                <NavLink to="/contact" className={styles.bigTitleLink}>Let’s work</NavLink>
             </div>
             <div className={styles.footerNavs}>
                 <ul>

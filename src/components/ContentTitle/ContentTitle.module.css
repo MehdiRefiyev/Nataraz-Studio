@@ -5,11 +5,10 @@
 }
 
 .contentName {
-    height: 100px;
     display: flex;
     width: 50%;
     color: #232323;
-    font-family: "AtypTrial-medium";
+    font-family: "AtypDisplay-medium";
     font-size: 128px;
     font-weight: 500;
     letter-spacing: -2.56px;
@@ -20,29 +19,47 @@
     display: flex;
     align-items: flex-end;
     flex-wrap: nowrap;
+    margin-bottom: 20px;
 }
 
 .contentTitle {
     max-width: 212px;
     color: #232323;
-    font-family: "AtypTrial-regular";
+    font-family: "AtypText-regular";
     font-size: 16px;
     font-weight: 400;
 }
 
 .contentLink{ 
-    font-family: "AtypTrial-regular";
+    font-family: "AtypText-regular";
     font-size: 16px;
     font-weight: 400;
     color:#232323;
     margin-left: auto;
-    text-decoration: underline;
-    text-underline-offset: 7px;
+    position: relative;
+}
+
+.contentLink::after{
+    content: '';
+    display: inline-block;
+    position: absolute;
+    bottom: -5px;
+    left: auto;
+    right: 0;
+    height: 0.9px;
+    width: 0%;
+    background-color: black;
+    transition: width 0.15s ease-in-out;
+}
+
+.contentLink:hover::after {
+    width: 100%;
+    left: 0;
+    right: auto;
 }
 
 @media (max-width:1150px){
     .contentName{
-        height: 82px;
         font-size: 105px;
     }
 }
@@ -52,10 +69,13 @@
         display: none;
     }
     .contentName{
-        height: 36px;
         font-size: 48px;
     }
-    .contentLink{ 
-        text-underline-offset: 5px;
+    .contentDiv{
+        margin-bottom: 15px;
+    }
+
+    .contentLink::after{
+        width: 100%;
     }
 }

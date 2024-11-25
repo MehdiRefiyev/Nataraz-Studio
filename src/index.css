@@ -1,6 +1,14 @@
+/* Remove tap highlight for all elements */
 * {
     margin: 0;
     padding: 0;
+    -webkit-tap-highlight-color: transparent;
+    /* Removes blue tap highlight */
+}
+
+/* Disable focus outline globally */
+*:focus {
+    outline: none;
 }
 
 a {
@@ -14,22 +22,54 @@ a {
 800: Extra Bold (Ultra Bold)
 900: Black (Heavy) */
 
+/*AtypDisplay*/
 
 @font-face {
-    font-family: 'AtypTrial-bold'; /*700: Medium*/
+    font-family: 'AtypDisplay-bold';
+    /*700: bold*/
     src: url('./assets/fonts/AtypDisplayTRIAL-Bold-BF65727125c8d1d.otf') format('truetype');
 }
 
 @font-face {
-    font-family: 'AtypTrial-medium'; /*500: Medium*/
+    font-family: 'AtypDisplay-medium';
+    /*500: Medium*/
     src: url('./assets/fonts/AtypDisplayTRIAL-Medium-BF65727125b8683.otf') format('truetype');
 }
 
 @font-face {
-    font-family: 'AtypTrial-regular'; /*400: Regular (Normal)*/
+    font-family: 'AtypDisplay-regular';
+    /*400: Regular (Normal)*/
     src: url('./assets/fonts/AtypDisplayTRIAL-Regular-BF65727125d566e.otf') format('truetype');
 }
+
 @font-face {
-    font-family: 'AtypTrial-light'; /*300: Light*/
-    src: url('./assets/fonts/AtypKidoTRIAL-Light-BF657271257834c.otf') format('truetype');
+    font-family: 'AtypDisplay-light';
+    /*300: Light*/
+    src: url('./assets/fonts/AtypDisplayTRIAL-Light-BF65727125c722b.otf') format('truetype');
+}
+
+/*AtypText*/
+
+@font-face {
+    font-family: 'AtypText-bold';
+    /*700: bold*/
+    src: url('./assets/fonts/AtypTextTRIAL-Bold-BF65727125ceed1.otf') format('truetype');
+}
+
+@font-face {
+    font-family: 'AtypText-medium';
+    /*500: Medium*/
+    src: url('./assets/fonts/AtypTextTRIAL-Medium-BF65727125d9c4c.otf') format('truetype');
+}
+
+@font-face {
+    font-family: 'AtypText-regular';
+    /*400: Regular (Normal)*/
+    src: url('./assets/fonts/AtypTextTRIAL-Regular-BF65727125ea126.otf') format('truetype');
+}
+
+@font-face {
+    font-family: 'AtypText-light';
+    /*300: Light*/
+    src: url('./assets/fonts/AtypTextTRIAL-Light-BF657271260361b.otf') format('truetype');
 }

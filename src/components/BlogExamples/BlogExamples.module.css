@@ -37,14 +37,18 @@
     }
 }
 
-@media (max-width: 992px){
+@media (max-width: 992px) {
+    .examplesContainer {
+        margin-bottom: 64px;
+    }
+
     .exampleCard {
         width: 330px;
         min-height: 325px;
     }
 }
 
-@media (max-width: 425px){
+@media (max-width: 425px) {
     .exampleCard {
         width: 300px;
         min-height: 325px;

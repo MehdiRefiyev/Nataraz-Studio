@@ -50,16 +50,16 @@ export default function Header() {
             <nav className={styles.defNav}>
                 <ul>
                     <li>
-                        <NavLink to="/works">Works</NavLink>
+                        <NavLink to="/works">Works <span></span></NavLink>
                     </li>
                     <li>
-                        <NavLink to="/services">Services</NavLink>
+                        <NavLink to="/services">Services <span></span></NavLink>
                     </li>
                     <li>
-                        <NavLink to="/about">About</NavLink>
+                        <NavLink to="/about">About <span></span></NavLink>
                     </li>
                     <li>
-                        <NavLink to="/contact">Contact</NavLink>
+                        <NavLink to="/contact">Contact <span></span></NavLink>
                     </li>
                 </ul>
             </nav>

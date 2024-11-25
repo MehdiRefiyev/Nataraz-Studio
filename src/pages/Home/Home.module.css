@@ -8,14 +8,14 @@
 .studioBased h1,
 span {
     color: #232323;
-    font-family: "AtypTrial-regular";
+    font-family: "AtypDisplay-regular";
     font-size: 5rem;
     font-style: normal;
     letter-spacing: -1.6px;
 }
 
 .studioBased span {
-    font-family: "AtypTrial-medium";
+    font-family: "AtypDisplay-medium";
     color: #0038FF;
     margin-bottom: 8px;
 }
@@ -23,7 +23,7 @@ span {
 .studioBased p {
     max-width: 458px;
     color:  #232323;
-    font-family: "AtypTrial-regular";
+    font-family: "AtypText-regular";
     font-size: 1rem;
     font-style: normal;
     font-weight: 400;

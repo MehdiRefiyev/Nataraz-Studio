@@ -37,6 +37,13 @@
     }
 }
 
+@media (max-width: 992px) {
+    .examplesContainer {
+        cursor: grab;
+        margin-bottom: 64px;
+    }
+}
+
 @media (max-width: 425px) {
     .exampleCard{
         width: 300px;

@@ -18,17 +18,36 @@
 .footerTitle {
     flex-direction: column;
     color: #232323;
-    font-family: "AtypTrial-medium";
+    font-family: "AtypDisplay-medium";
     font-size: 80px;
     letter-spacing: -1.6px;
 }
 
-.footerTitle span {
+.footerTitle .bigTitleLink {
     color: #0038FF;
-    font-family: "AtypTrial-medium";
-    text-decoration-line: underline;
-    text-decoration-thickness: 2px;
-    text-underline-offset: 7px;
+    font-family: "AtypDisplay-medium";
+    position: relative;
+    display: inline-block;
+    width: fit-content;
+}
+
+.bigTitleLink::after{
+    content: '';
+    display: inline-block;
+    position: absolute;
+    bottom: 0;
+    left: auto;
+    right: 0;
+    height: 2.7px;
+    width: 0%;
+    background-color: #0038FF;
+    transition: width 0.15s ease-in-out;
+}
+
+.bigTitleLink:hover::after {
+    width: 100%;
+    left: 0;
+    right: auto;
 }
 
 .footerNavs {
@@ -46,12 +65,12 @@
 
 .footerNavs ul li:first-child {
     color: #232323;
-    font-family: "AtypTrial-medium";
+    font-family: "AtypText-medium";
     font-size: 24px;
 }
 
 .footerNavs ul li {
-    font-family: "AtypTrial-regular";
+    font-family: "AtypText-regular";
     font-size: 16px;
     letter-spacing: -0.32px;
 }
@@ -62,7 +81,7 @@
 
 .contactUl li:first-child {
     color: #232323;
-    font-family: "AtypTrial-medium";
+    font-family: "AtypText-medium";
     font-size: 24px;
     text-decoration-line: none;
 }
@@ -94,13 +113,13 @@
 
 .owner {
     color: #454545;
-    font-family: "AtypTrial-regular";
+    font-family: "AtypText-regular";
     font-size: 14px;
 }
 
 .upBtn {
     color:#454545;
-    font-family: "AtypTrial-regular";
+    font-family: "AtypText-regular";
     font-size: 14px;
     display: flex;
     align-items: center;
@@ -110,12 +129,12 @@
 
 .standFor{
     color: #454545;
-    font-family: "AtypTrial-regular";
+    font-family: "AtypText-regular";
     font-size: 14px;
 }
 
 .standFor b{
-    font-family: "AtypTrial-medium";
+    font-family: "AtypText-medium";
 }
 
 @media (max-width:992px) {
@@ -131,10 +150,13 @@
         width: 100%;
         font-size: 44px;
     }
-    .footerTitle span {
+    .footerTitle .bigTitleLink {
         width: 100%;
         font-size: 44px;
         text-decoration: none;
+    }
+    .bigTitleLink::after{
+        display: none;
     }
 
     .footerNavs{
