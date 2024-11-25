@@ -13,8 +13,8 @@ export function DataProvider({ children }) {
         async function fetchData() {
             try {
                 const authHeader = 'Basic ' + btoa('shinataraz:12345shi'); // Создаем заголовок авторизации
-
-                // Выполняем параллельные запросы с авторизацией
+                
+                // Выполняем параллельные запросы с авторизацией         (axios instance elave eleyersen)
                 const [videoResponse, partnerResponse] = await Promise.all([
                     fetch('/api/v1/general/', {
                         method: 'GET',
