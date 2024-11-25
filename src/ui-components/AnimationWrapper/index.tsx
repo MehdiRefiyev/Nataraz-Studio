@@ -1,6 +1,6 @@
-import React, { useEffect, useRef, ReactNode } from 'react';
-import { gsap } from 'gsap';
-import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import React, { useEffect, useRef, ReactNode } from "react";
+import { gsap } from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -19,9 +19,9 @@ const AnimationWrapper: React.FC<AnimationWrapperProps> = ({ children }) => {
         const tl = gsap.timeline({
           scrollTrigger: {
             trigger: child,
-            start: 'top 80%',
-            end: 'top 30%',
-            toggleActions: 'play none none none',
+            start: "top 80%",
+            end: "top 30%",
+            toggleActions: "play none none none",
             once: true,
           },
         });

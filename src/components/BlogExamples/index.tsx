@@ -55,13 +55,15 @@ export function BlogExamples() {
       }
     }
   }, []);
-
+  //classnames
   return (
     <div className={styles.examplesContainer} ref={containerRef}>
       <motion.div
         className={styles.cardsWrapper}
         drag={isOverflowing ? "x" : false}
-        dragConstraints={isOverflowing ? { left: -dragConstraintLeft, right: 0 } : {}}
+        dragConstraints={
+          isOverflowing ? { left: -dragConstraintLeft, right: 0 } : {}
+        }
         style={{ display: "flex" }}
       >
         {[...Array(3)].map((_, index) => (

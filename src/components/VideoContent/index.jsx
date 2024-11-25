@@ -1,6 +1,6 @@
-import React, { useContext } from 'react'
+import React, { useContext } from 'react';
 import { DataContext } from '../../api-context/DataContext';
-import styles from'../VideoContent/VideoContent.module.css'
+import styles from '../VideoContent/VideoContent.module.css';
 
 import natarazVideoFake from '../../assets/video/natarazVideo.mp4';
 
@@ -8,6 +8,8 @@ import natarazVideoFake from '../../assets/video/natarazVideo.mp4';
 export function VideoContent() {
 
     const { data, loading } = useContext(DataContext);
+
+    // if(!loading && !data.videoData) return <div>...Loading</div>
     
 
     return (
