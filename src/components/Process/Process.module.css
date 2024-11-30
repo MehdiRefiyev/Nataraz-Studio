@@ -35,7 +35,7 @@
     justify-content: space-between;
     box-sizing: border-box;
     z-index: 4;
-    transition: all 1s ease-out;
+    transition: all 0.5s ease-out;
 }
 
 .nonDiscovered h2 {
@@ -62,7 +62,7 @@
     justify-content: space-between;
     box-sizing: border-box;
     background: transparent;
-    transition: all 1s ease-out;
+    transition: all 0.5s ease-out;
     z-index: 3;
 }
 
@@ -78,7 +78,7 @@
     font-size: 20px;
     line-height: 150%;
     visibility: hidden;
-    transition: all 0.5s ease-out;
+    transition: all 0.25s ease-out;
     /* 30px */
 }
 
