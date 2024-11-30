@@ -1,0 +1,19 @@
+.headingContainer{
+    width: 100%;
+    display: flex;
+    margin-top: 32px;
+}
+.text {
+    color:#232323;
+    font-family: "AtypDisplay-medium";
+    font-size: 128px;
+    letter-spacing: -2.56px;
+}
+
+@media (max-width:992px) {
+    .text{
+        max-width: 233px !important;
+        font-size: 48px;
+        letter-spacing: -0.96px; 
+    }
+}

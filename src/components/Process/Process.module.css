@@ -1,0 +1,125 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: flex-end;
+    margin-top: 48px;
+}
+
+.allProcess {
+    max-width: 920px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.processCard {
+    display: flex;
+    width: 448px;
+    height: 448px;
+    flex-direction: column;
+    box-sizing: border-box;
+    border: 1px solid #B0B0B0;
+    position: relative;
+}
+
+.nonDiscovered {
+    position: absolute;
+    top: 0;
+    right: 0;
+    display: flex;
+    width: 100%;
+    height: 100%;
+    padding: 24px;
+    flex-direction: column;
+    justify-content: space-between;
+    box-sizing: border-box;
+    z-index: 4;
+    transition: all 1s ease-out;
+}
+
+.nonDiscovered h2 {
+    color: #232323;
+    font-family: "AtypText-light";
+    font-size: 20px;
+}
+
+.nonDiscovered h1 {
+    color: #232323;
+    font-family: "AtypText-light";
+    font-size: 48px;
+}
+
+.discovered {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    display: flex;
+    width: 100%;
+    height: 0;
+    padding: 24px;
+    flex-direction: column;
+    justify-content: space-between;
+    box-sizing: border-box;
+    background: transparent;
+    transition: all 1s ease-out;
+    z-index: 3;
+}
+
+.discovered h2 {
+    color: #FFF;
+    font-family: "AtypText-light";
+    font-size: 24px;
+}
+
+.discovered p {
+    color: transparent;
+    font-family: "AtypText-light";
+    font-size: 20px;
+    line-height: 150%;
+    visibility: hidden;
+    transition: all 0.5s ease-out;
+    /* 30px */
+}
+
+.processCard:hover .discovered {
+    height: 100%;
+    z-index: 4;
+    background: #0038FF;
+}
+
+.processCard:hover .discovered p {
+    color: #FFF;
+    visibility: visible;
+}
+
+.processCard:hover .nonDiscovered {
+    height: 0;
+    z-index: 3;
+}
+
+.processCard:hover .nonDiscovered h2 {
+    color: transparent;
+}
+
+@media (max-width:992px) {
+
+    .allProcess{
+        max-width: 100%;
+    }
+
+    .processCard {
+        width: 343px;
+        height: 343px;
+    }
+}
+
+@media (max-width: 450px) {
+
+    .allProcess{
+        justify-content: center;
+    }
+    .processCard{
+        width: 100vh;
+    }
+}

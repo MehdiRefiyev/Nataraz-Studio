@@ -1,0 +1,56 @@
+.container {
+    display: flex;
+    justify-content: space-between;
+    padding: 48px 0px;
+    min-height: 628px;
+    box-sizing: border-box;
+}
+
+.navigationArea {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.navBar {
+    display: flex;
+    gap: 64px;
+}
+
+.socialBar , .contactBar {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: 16px;
+}
+
+.socialBar li , .contactBar li {
+    color: #232323;
+    font-family: "AtypText-regular";
+    font-size: 16px;
+    letter-spacing: -0.32px;
+}
+
+.contactBar li {
+    text-decoration: underline;
+    text-underline-offset: 7px;
+    text-decoration-thickness: 1px;
+}
+
+.socialBar li:first-child {
+    color: #232323;
+    font-family: "AtypText-medium";
+    font-size: 24px;
+    letter-spacing: -0.48px;
+    margin-bottom: 8px;
+}
+
+.contactBar li:first-child {
+    color: #232323;
+    font-family: "AtypText-medium";
+    font-size: 24px;
+    letter-spacing: -0.48px;
+    margin-bottom: 8px;
+    text-decoration: none;
+}

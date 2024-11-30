@@ -1,0 +1,92 @@
+.examplesContainer {
+    display: flex;
+    user-select: none;
+    margin: 48px 0px 128px 0px;
+    overflow-x: hidden;
+    cursor: none;
+}
+
+.cardsWrapper {
+    display: flex;
+    gap: 24px;
+}
+
+.exampleCard {
+    width: 325px;
+    min-height: 486px;
+    display: flex;
+}
+
+.dragCursor {
+    display: flex;
+    width: 0px;
+    height: 0px;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    pointer-events: none;
+    z-index: 1000;
+    color: #FFF;
+    font-family: "AtypText-regular";
+    font-size: 0px;
+    letter-spacing: -0.32px;
+    border-radius: 96px;
+    background:#0038FF;
+    opacity: 1;
+    transition: width 0.1s ease-out, height 0.1s ease-out, font-size 0.1s ease-out, opacity 0.1s ease-out;
+}
+.examplesContainer:hover .dragCursor {
+    width: 96px;
+    height: 96px;
+    font-size: 16px;
+    opacity: 1;
+}
+
+@media (max-width: 1320px) {
+
+    .cardsWrapper {
+        cursor: none;
+        user-select: none;
+    }
+
+    .cardsWrapper:active {
+        cursor: none;
+    }
+}
+
+@media (max-width: 992px) {
+    .examplesContainer{
+        cursor: pointer;
+    }
+    .cardsWrapper {
+        cursor: pointer;
+        user-select: none;
+    }
+
+    .cardsWrapper:active {
+        cursor: pointer;
+    }
+    .dragCursor{
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .examplesContainer {
+        display: none;
+    }
+}
+
+.mobileContainer{
+    display: none;
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 28px;
+    margin-top: 32px;
+}
+
+@media (max-width: 768px) {
+    .mobileContainer {
+        display: flex;
+    }
+}

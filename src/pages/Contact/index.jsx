@@ -1,8 +1,15 @@
 import React from 'react'
+import Heading from '../../components/Heading'
+import FormContact from '../../components/FormContact'
 
 function Contact() {
   return (
-    <div>Contact</div>
+    <>
+      <Heading text={"Contact"}  maxWidth={550}/>
+
+      <FormContact />
+
+    </>
   )
 }
 

@@ -1,0 +1,93 @@
+.card {
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    gap: 24px;
+    cursor: none;
+}
+
+.cardImg {
+    width: 212px;
+    height: 282px;
+    display: flex;
+}
+
+.cardImg .imagePlace {
+    width: 100%;
+    height: 100%;
+    display: flex;
+}
+
+.cardImg .imagePlace img {
+    width: 100%;
+    height: 100%;
+    transition: border-radius 0.3s ease, transform 0.3s ease;
+    border: none;
+    user-select: none;
+}
+
+.cardMain {
+    width: calc(566px - 236px);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: 12px;
+}
+
+.cardMain p {
+    color: #3D3D3D;
+    font-family: "AtypText-regular";
+    font-size: 16px;
+    line-height: 150%;
+}
+
+.cardMain .personInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.cardMain .personInfo p {
+    color: #4F4F4F;
+    font-family: "AtypText-regular";
+    font-size: 14px;
+    letter-spacing: -0.28px;
+}
+
+.cardMain .personInfo h1 {
+    color: #4F4F4F;
+    font-family: "AtypText-light";
+    font-size: 16px;
+    line-height: 120%;
+}
+
+.card:hover .cardImg .imagePlace img {
+    border-radius: 24px;
+}
+
+@media (max-width: 992px) {
+    .card {
+        width: calc(100% - 24px);
+        gap: 10px;
+        flex-direction: column;
+        flex-wrap: nowrap;
+    }
+    .cardImg{
+        width: 150px;
+        height: 225px;
+    }
+    .cardMain{
+        width: 100%;
+    }
+    .cardMain p{
+        font-size: 14px;
+    }
+
+    .cardMain .personInfo {
+        gap: 4px;
+    }
+
+    .cardMain .personInfo h1 {
+        font-size: 14px;
+    }
+}

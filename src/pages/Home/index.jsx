@@ -7,6 +7,7 @@ import { WorkExamples } from '../../components/WorkExamples/index.tsx';
 import AnimationWrapper from '../../ui-components/AnimationWrapper/index.tsx';
 import { BlogExamples } from '../../components/BlogExamples/index.tsx';
 import ServicesExamples from '../../components/ServicesExamples/index.jsx';
+import Footer from '../../components/Footer/index.jsx';
 
 function Home() {
   return (
@@ -33,6 +34,8 @@ function Home() {
         <ContentTitle contentName="Blog" navPath="/blog" navDisplay="flex" linkName="See more" />
         <BlogExamples />
       </AnimationWrapper>
+
+      <Footer />
     </>
   );
 }

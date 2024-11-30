@@ -11,3 +11,5 @@ function BlogInner() {
 }
 
 export default BlogInner
+
+//<Footer />

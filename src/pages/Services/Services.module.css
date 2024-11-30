@@ -1,0 +1,9 @@
+.primaryHeading{
+    margin-top: 32px;
+}
+
+@media (max-width:992px) {
+    .primaryHeading{
+        margin-top: 48px;
+    }
+}

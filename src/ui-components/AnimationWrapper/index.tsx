@@ -16,23 +16,29 @@ const AnimationWrapper: React.FC<AnimationWrapperProps> = ({ children }) => {
 
     if (childElements) {
       Array.from(childElements).forEach((child) => {
-        const tl = gsap.timeline({
-          scrollTrigger: {
-            trigger: child,
-            start: "top 80%",
-            end: "top 30%",
-            toggleActions: "play none none none",
-            once: true,
-          },
-        });
+        if (child instanceof HTMLElement) {
+          const tl = gsap.timeline({
+            scrollTrigger: {
+              trigger: child,
+              start: "top 80%",
+              end: "top 30%",
+              toggleActions: "play none none none",
+              once: true,
+            },
+          });
 
-        tl.fromTo(
-          child,
-          { opacity: 0, y: 30 },
-          { opacity: 1, y: 0, duration: 1 }
-        );
+          tl.fromTo(
+            child,
+            { opacity: 0, y: 30 },
+            { opacity: 1, y: 0, duration: 1 }
+          );
+        } else {
+          console.warn("Invalid child element for ScrollTrigger", child);
+        }
       });
     }
+
+    ScrollTrigger.refresh();
 
     return () => {
       ScrollTrigger.getAll().forEach((trigger) => trigger.kill());

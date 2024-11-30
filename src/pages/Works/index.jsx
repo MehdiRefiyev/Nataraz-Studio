@@ -10,9 +10,11 @@ function Works() {
 
   return (
     <div style={headerStyle}>
-      Works
+      Works 
     </div>
   )
 }
 
 export default Works
+
+//<Footer />

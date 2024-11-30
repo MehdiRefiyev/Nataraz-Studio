@@ -1,0 +1,57 @@
+.container {
+    display: flex;
+    margin: 128px 0px;
+    justify-content: flex-end;
+}
+
+.textArea {
+    min-width: 920px;
+    display: flex;
+    flex-direction: column;
+    gap: 64px;
+}
+
+.partOne,
+.partTwo {
+    display: flex;
+    justify-content: space-between;
+}
+
+.partOne h1,
+.partTwo h1 {
+    max-width: 275px;
+    color: #232323;
+    font-family: "AtypText-regular";
+    font-size: 16px;
+    line-height: 120%;
+}
+
+.partOne p,
+.partTwo p {
+    max-width: 563px;
+    color: #3D3D3D;
+    font-family: "AtypText-light";
+    font-size: 18px;
+    line-height: 145%;
+}
+
+@media (max-width:992px) {
+    .container{
+        margin: 64px 0px;
+    }
+    .textArea {
+        min-width: 100%;
+        gap: 40px;
+    }
+
+    .partOne,
+    .partTwo{
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+    
+    .partOne h1,
+    .partTwo h1 {
+        min-width: 100%;
+    }
+}

@@ -1,0 +1,114 @@
+.card {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    cursor: none;
+}
+
+.cardImg {
+    width: 100%;
+    height: 440px;
+    display: flex;
+}
+
+.cardImg a {
+    text-decoration: none;
+    width: 100%;
+    height: 100%;
+    display: flex;
+}
+
+.cardImg a img {
+    width: 100%;
+    height: 100%;
+    transition: border-radius 0.3s ease, transform 0.3s ease;
+    border: none;
+    user-select: none;
+}
+
+.cardMain {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.cardCategories {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.cardCategories .categoriDiv {
+    display: flex;
+    color: #5D5D5D;
+    font-family: "AtypText-regular";
+    font-size: 12px;
+    letter-spacing: -0.24px;
+    text-transform: uppercase;
+    align-items: center
+}
+
+.cardCategories .categoriDiv span {
+    font-size: 20px;
+    margin: 0 8px;
+}
+
+.cardCategories .categoriDiv:last-child span {
+    display: none;
+}
+
+.cardInfo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+}
+
+.cardInfo h2 {
+    color: #232323;
+    font-family: "AtypText-light";
+    font-size: 20px;
+}
+
+.cardInfo .linkedIn {
+    cursor: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: nowrap;
+    flex-direction: column;
+}
+
+.cardInfo .linkedIn img{
+    height: 18px;
+    width: 18px;
+}
+
+.card:hover .cardImg a img {
+    border-radius: 24px;
+}
+
+@media (max-width: 992px) {
+
+    .card{
+        cursor: pointer;
+    }
+
+    .cardInfo .linkedIn {
+        cursor: pointer;
+    }
+}
+
+@media (max-width: 768px) {
+    .card {
+        width: 47%;
+    }
+}
+@media (max-width: 550px) {
+    .card {
+        width: 100%;
+    }
+}
