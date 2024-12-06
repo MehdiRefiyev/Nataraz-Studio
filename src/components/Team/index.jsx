@@ -1,44 +1,56 @@
 import React, { useRef, useState, useEffect } from "react";
 import { motion } from "framer-motion";
-import styles from "./Testimonials.module.css";
-import TestimonialCard from "../TestimonialCard";
+import styles from "./Team.module.css";
 import cardImg from "../../assets/images/png/cardImg1.png";
+import TeamCard from "../TeamCard";
 
 let fakeData = [
   {
     id: 1,
     image: cardImg,
-    name: "Ali Badalov",
-    position: "Founder of Matlab Growth",
-    title: "Nataraz Studio delivered a flawless commercial video, capturing our brand message perfectly. Highly recommended",
+    categories: ["branding", "Art direction"],
+    name: "Solar",
+    title: "card image carpa diyem",
+    link: "https://landing.ant.design/",
   },
   {
     id: 2,
     image: cardImg,
-    name: "Mehdi",
-    position: "Founder of Matlab Growth",
-    title: "Nataraz Studio delivered a flawless commercial video, capturing our brand message perfectly. Highly recommended",
+    categories: ["branding", "Art direction"],
+    name: "Solar",
+    title: "card image carpa diyem",
+    link: "https://landing.ant.design/",
   },
   {
     id: 3,
     image: cardImg,
-    name: "Ali Badalov",
-    position: "Founder of Matlab Growth",
-    title: "Nataraz Studio delivered a flawless commercial video, capturing our brand message perfectly. Highly recommended",
+    categories: ["branding", "Art direction"],
+    name: "Solar",
+    title: "card image carpa diyem",
+    link: "https://landing.ant.design/",
   },
   {
     id: 4,
     image: cardImg,
-    name: "Ali Badalov",
-    position: "Founder of Matlab Growth",
-    title: "Nataraz Studio delivered a flawless commercial video, capturing our brand message perfectly. Highly recommended",
+    categories: ["mehdi", "Art direction"],
+    name: "Solar",
+    title: "card image carpa diyem",
+    link: "https://landing.ant.design/",
+  },
+  {
+    id: 5,
+    image: cardImg,
+    categories: ["mehdi", "Art direction"],
+    name: "Solar",
+    title: "card image carpa diyem",
+    link: "https://landing.ant.design/",
   }
 ];
 
-export function Testimonials() {
-  const containerRef = useRef<HTMLDivElement | null>(null);
-  const cardRef = useRef<HTMLDivElement | null>(null); // Ref for the exampleCard
-  const dragCursorRef = useRef<HTMLDivElement | null>(null);
+export function Team() {
+  const containerRef = useRef(null);
+  const cardRef = useRef(null); // Ref for the exampleCard
+  const dragCursorRef = useRef(null);
 
   const [isOverflowing, setIsOverflowing] = useState(false);
   const [dragConstraintLeft, setDragConstraintLeft] = useState(0);
@@ -47,7 +59,7 @@ export function Testimonials() {
 
     const container = containerRef.current;
 
-    const handleMouseMove = (event: MouseEvent) => {
+    const handleMouseMove = (event) => {
       const mouseX = event.pageX; // Mouse's X-coordinate relative to the document
       const mouseY = event.clientY; // Mouse's Y-coordinate relative to the document
 
@@ -77,7 +89,7 @@ export function Testimonials() {
       // Calculate dynamic drag constraints if cards overflow
       if (totalWidth > containerWidth) {
 
-        const dragLeft = totalWidth - containerWidth;
+        const dragLeft = totalWidth - containerWidth + (24 * (fakeData.length - 1)); // Adjust spacing dynamically// Also when back done working with Api you need put into place fakeData length the original api data  length
 
         setIsOverflowing(true);
         setDragConstraintLeft(dragLeft); // Set the dynamic left drag constraint
@@ -93,6 +105,7 @@ export function Testimonials() {
   }, []);
 
   return (
+    <>
       <div className={styles.examplesContainer} ref={containerRef}>
 
         <div className={styles.dragCursor} ref={dragCursorRef} draggable>
@@ -111,10 +124,16 @@ export function Testimonials() {
               className={styles.exampleCard}
               ref={index === 0 ? cardRef : null} // Assign ref only to the first card
             >
-              <TestimonialCard data={data} />
+              <TeamCard data={data} />
             </motion.div>
           ))}
         </motion.div>
       </div>
+      <div className={styles.mobileContainer}>
+        {fakeData.map((data) => (
+            <TeamCard data={data} key={data.id} />
+        ))}
+      </div>
+    </>
   );
 }

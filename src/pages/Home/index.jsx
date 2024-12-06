@@ -3,10 +3,10 @@ import styles from "../Home/Home.module.css";
 import { VideoContent } from '../../components/VideoContent';
 import { PartnersSlider } from '../../components/PartnersSlider';
 import { ContentTitle } from '../../components/ContentTitle';
-import { WorkExamples } from '../../components/WorkExamples/index.tsx';     
-import AnimationWrapper from '../../ui-components/AnimationWrapper/index.tsx';
-import { BlogExamples } from '../../components/BlogExamples/index.tsx';
-import ServicesExamples from '../../components/ServicesExamples/index.jsx';
+import { WorkExamples } from '../../components/WorkExamples';     
+import AnimationWrapper from '../../ui-components/AnimationWrapper';
+import { BlogExamples } from '../../components/BlogExamples';
+import ServicesExamples from '../../components/ServicesExamples';
 import Footer from '../../components/Footer/index.jsx';
 
 function Home() {

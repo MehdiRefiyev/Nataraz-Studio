@@ -45,8 +45,8 @@ let fakeData = [
 ];
 
 export function WorkExamples() {
-  const containerRef = useRef<HTMLDivElement | null>(null);
-  const cardRef = useRef<HTMLDivElement | null>(null); // Ref for the exampleCard
+  const containerRef = useRef(null);
+  const cardRef = useRef(null); // Ref for the exampleCard
   const [isOverflowing, setIsOverflowing] = useState(false);
   const [dragConstraintLeft, setDragConstraintLeft] = useState(0);
 

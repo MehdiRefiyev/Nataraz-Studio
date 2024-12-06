@@ -1,15 +1,12 @@
-import React, { useEffect, useRef, ReactNode } from "react";
+import React, { useEffect, useRef } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 gsap.registerPlugin(ScrollTrigger);
 
-interface AnimationWrapperProps {
-  children: ReactNode; // Explicitly declare the children prop type
-}
 
-const AnimationWrapper: React.FC<AnimationWrapperProps> = ({ children }) => {
-  const wrapperRef = useRef<HTMLDivElement | null>(null);
+const AnimationWrapper = ({ children }) => {
+  const wrapperRef = useRef(null);
 
   useEffect(() => {
     const childElements = wrapperRef.current?.children;

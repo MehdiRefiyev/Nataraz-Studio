@@ -1,22 +1,98 @@
-import React, { useState } from 'react'
+import React, { useState, useRef, useEffect } from 'react'
 import styles from './FormContact.module.css'
-import closeImg from '../../assets/images/png/close-18.png'
+import { FormButton } from '../FormButton';
 
 export default function FormContact() {
 
-    const [active, setActive] = useState({
-        first: false,
-        second: false,
-    });
+    const textRef = useRef(null);
+    const nameRef = useRef('');
+    const companyRef = useRef('');
+    const phoneRef = useRef('');
+    const emailRef = useRef('');
 
-    const [able, setAble] = useState({
-        first: false,
-        second: false,
-    });
+    const [currentValue, setCurrentValue] = useState("");
+
+    const [categories, setCategories] = useState([]);
+
+    function getCategories(e, active) {
+
+        let newElement = e.target.textContent;
+
+        if (!active) {
+            
+            if (!categories.includes(newElement)) {
+                
+                setCategories(categories => [...categories, newElement])
+            }
+        }
+        else {
+            
+            const index = categories.indexOf(newElement); // Find the index of the string
+
+            if (index !== -1) {
+                const filteredArray = categories.filter(item => item !== newElement);
+                
+                setCategories(filteredArray)
+            }
+        }
+    }
+
+    useEffect(() => {
+        if (textRef.current) {
+
+            let element = textRef.current;
+
+            
+            if (element.value === '') {
+                
+                element.style.height = "53px";
+            }
+            else {
+                
+                element.style.height = "px";
+                
+                const scrollHeight = element.scrollHeight;
+                
+                element.style.height = `${scrollHeight}px`;
+            }
+        }
+    }, [currentValue]);
 
 
-    // console.log(active.first);
+    const handleSubmit = (event) => {
 
+        event.preventDefault();
+
+        let newObj = {
+            
+            name: nameRef.current.value,
+            
+            company: companyRef.current.value,
+            
+            phone: phoneRef.current.value,
+            
+            email: emailRef.current.value,
+            
+            about: textRef.current.value,
+
+            categories: categories,
+        }
+
+        
+        nameRef.current.value = '';
+        
+        companyRef.current.value = '';
+        
+        phoneRef.current.value = '';
+        
+        emailRef.current.value = '';
+        
+        textRef.current.value = '';
+
+
+        console.log(newObj);
+
+    }
 
     return (
         <div className={styles.container}>
@@ -62,14 +138,22 @@ export default function FormContact() {
                     </ul>
                 </div>
             </div>
-            <form className={styles.form}>
+            <form className={styles.form} onSubmit={handleSubmit}>
                 <div className={styles.formHead}>
                     <h1>First off all, a little about you</h1>
                     <div className={styles.mainInputs}>
-                        <input type="text" placeholder='Name' />
-                        <input type="text" placeholder='Company' />
-                        <input type="text" placeholder='Phone' />
-                        <input type="email" placeholder='Email' />
+                        <input type="text" placeholder='Name' required
+                            
+                            ref={nameRef} />
+                        <input type="text" placeholder='Company' required
+                            
+                            ref={companyRef} />
+                        <input type="tel" placeholder='Phone' required
+                            
+                            ref={phoneRef} />
+                        <input type="email" placeholder='Email'
+                            
+                            ref={emailRef} />
                     </div>
                 </div>
                 <div className={styles.formMain}>
@@ -78,48 +162,24 @@ export default function FormContact() {
                     <div className={styles.userInteres}>
                         <h1>I am interested in:</h1>
                         <div className={styles.optionsContainer}>
-                            <button type='button' className={active.first ?  styles.activBtn : ''} onClick={() => setActive({
-                                    first: !active.first,
-                                    second: false,
 
-                                })}>
-                                    branding
-                                {active.first ? <img src={closeImg} alt='' /> : ""}
-                            </button>
-                            <button type='button' className={active.second ?  styles.activBtn : ''}  onClick={() => setActive({
-                                    first: false,
-                                    second: !active.second,
+                            <FormButton name={"branding"} callback={getCategories} />
+                            <FormButton name={"Mehdi"} callback={getCategories} />
+                            <FormButton name={"Rail"} callback={getCategories} />
 
-                                })}>
-                                    branding
-                                {active.second ? <img src={closeImg} alt='' /> : ""}
-                            </button>
                         </div>
                     </div>
 
                     <div className={styles.userBudget}>
                         <h1>My budget is:</h1>
                         <div className={styles.optionsContainer}>
-                           
-                            <button type='button' className={able.first ?  styles.activBtn : ''} onClick={() => setAble({
-                                    first: !able.first,
-                                    second: false,
-                                })}>
-                                    {`1500>2000`}
-                                {able.first ? <img src={closeImg} alt='' /> : ""}
-                            </button>
+                            <FormButton name={"1500>2000"} callback={getCategories} />
+                            <FormButton name={"1750>2000"} callback={getCategories} />
+                            <FormButton name={"1 manat"} callback={getCategories} />
 
-                            <button type='button' className={able.second ?  styles.activBtn : ''} onClick={() => setAble({
-                                    first: false,
-                                    second: !able.second,
-                                })}>
-                                    branding
-                                {able.second ? <img src={closeImg} alt='' /> : ""}
-                            </button>
                         </div>
                     </div>
-
-                    <input type="text" placeholder='About' className={styles.aboutUser} />
+                    <textarea placeholder="About" ref={textRef} onChange={e => { setCurrentValue(e.target.value); }} className={styles.aboutUser} />
                 </div>
 
                 <div className={styles.formFotter}>

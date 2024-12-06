@@ -3,10 +3,10 @@ import Heading from '../../components/Heading'
 import TextArea from '../../components/TextArea'
 import { ContentTitle } from '../../components/ContentTitle'
 import { PartnersSlider } from '../../components/PartnersSlider'
-import AnimationWrapper from '../../ui-components/AnimationWrapper/index.tsx'
-import { Team } from '../../components/Team/index.tsx'
+import AnimationWrapper from '../../ui-components/AnimationWrapper'
+import { Team } from '../../components/Team'
 import styles from './About.module.css'
-import { Testimonials } from '../../components/Testimonials/index.tsx'
+import { Testimonials } from '../../components/Testimonials'
 import Footer from '../../components/Footer/index.jsx'
 
 function About() {

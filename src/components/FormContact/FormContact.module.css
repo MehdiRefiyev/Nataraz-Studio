@@ -2,8 +2,9 @@
     display: flex;
     justify-content: space-between;
     padding: 48px 0px;
-    min-height: 628px;
+    height: calc(100vh - 257px);
     box-sizing: border-box;
+    /* overflow: auto; */
 }
 
 .navigationArea {
@@ -57,11 +58,45 @@
     text-decoration: none;
 }
 
+/*scroll css start*/
 .form {
+    height: 100%;
     display: flex;
     max-width: 684px;
     flex-direction: column;
+    overflow-y: auto;
+    overscroll-behavior-y: contain;
+
+    /* position: relative; */
+    /* overflow-x: hidden; */
+
+    /* overflow-y: scroll !important; */
+    /* touch-action: auto;
+    scroll-behavior: smooth;  */
+
+    /* flex-grow: 0;
+    flex-shrink: 0;
+    flex-basis: auto; */
+    /* -webkit-overflow-scrolling: touch; */
+    scrollbar-width: thin;
+    /* overscroll-behavior-y: auto; */
 }
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+/* .form::-webkit-scrollbar {
+    display: none;
+} */
+
+/* Hide scrollbar for IE, Edge and Firefox */
+/* .form { */
+/* IE and Edge */
+/* -ms-overflow-style: none; */
+
+/* Firefox */
+/* scrollbar-width: none; */
+/* } */
+
+/*scroll css end*/
 
 .formHead {
     display: flex;
@@ -85,7 +120,7 @@
 
 .mainInputs input {
     display: flex;
-    width: 300px;
+    width: 324px;
     padding: 12px 0px;
     align-items: center;
     border: none;
@@ -134,99 +169,39 @@
     flex-wrap: wrap;
 }
 
-.userInteres .optionsContainer button {
-    display: flex;
-    padding: 6px 8px 4px 12px;
-    justify-content: center;
-    align-items: center;
-    gap: 6px;
-    border-radius: 8px;
-    border: 1px solid #B0B0B0;
-    /* background: rgba(35, 35, 35, 0.08); */
-    background-color: transparent;
-    color: #6D6D6D;
-    font-family: "AtypText-regular";
-    font-size: 16px;
-    letter-spacing: -0.32px;
-    text-transform: uppercase;
-}
-.userInteres .optionsContainer .activBtn{
-    display: flex;
-    padding: 6px 8px 4px 12px;
-    justify-content: center;
-    align-items: center;
-    gap: 6px;
-    border-radius: 8px;
-    border: 1px solid #3D3D3D;
-    background: rgba(35, 35, 35, 0.08);
-    color: #3D3D3D;
-    font-family: "AtypText-regular";
-    font-size: 16px;
-    letter-spacing: -0.32px;
-    text-transform: uppercase;
-}
-
-.userInteres .optionsContainer button img{
-    margin-bottom: 3px;
-    height: 16px;
-    width: 16px;
-}
-
-.userBudget .optionsContainer button {
-    display: flex;
-    padding: 6px 8px 4px 12px;
-    justify-content: center;
-    align-items: center;
-    gap: 6px;
-    border-radius: 8px;
-    border: 1px solid #B0B0B0;
-    /* background: rgba(35, 35, 35, 0.08); */
-    background-color: transparent;
-    color: #6D6D6D;
-    font-family: "AtypText-regular";
-    font-size: 16px;
-    letter-spacing: -0.32px;
-    text-transform: uppercase;
-}
-
-.userBudget .optionsContainer .activBtn{
-    display: flex;
-    padding: 6px 8px 4px 12px;
-    justify-content: center;
-    align-items: center;
-    gap: 6px;
-    border-radius: 8px;
-    border: 1px solid #3D3D3D;
-    background: rgba(35, 35, 35, 0.08);
-    color: #3D3D3D;
-    font-family: "AtypText-regular";
-    font-size: 16px;
-    letter-spacing: -0.32px;
-    text-transform: uppercase;
-}
-
-.userBudget .optionsContainer button img{
-    margin-bottom: 3px;
-    height: 16px;
-    width: 16px;
-}
-
 .formMain .aboutUser {
+    height: 28px;
+    height: fit-content;
     display: flex;
     width: 100%;
-    padding: 12px 0px;
+    padding-top: 14px;
+    box-sizing: border-box;
     align-items: center;
     border: none;
-    border-bottom: 1px solid #888;
+    border-bottom: 1px solid #B0B0B0;
     color: #B0B0B0;
     font-family: "AtypText-regular";
     font-size: 16px;
     margin-bottom: 32px;
+    line-height: 120%;
+    resize: none;
+    white-space: normal;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    scrollbar-width: thin;
+    -ms-overflow-style: none;
+    scrollbar-width: none; 
 }
 
 .formMain .aboutUser:focus {
     color: #232323;
     border-bottom-color: #232323;
+    padding-bottom: 12px;
+    /* resize: vertical; */
+}
+
+.formMain .aboutUser::-webkit-scrollbar{
+    display: none;
 }
 
 .formFotter {
@@ -245,23 +220,34 @@
     font-family: "AtypText-light";
     font-size: 16px;
     padding-top: 11px;
+    text-transform: capitalize;
 }
 
 @media (max-width: 1100px) {
-    .form{
+    .form {
         max-width: 525px;
     }
+
     .mainInputs input {
-        width: 250px;
+        width: 244px;
     }
 }
 
 @media (max-width: 992px) {
-    .form{
+    .container{
+        height: 100%;
+        padding-bottom: 40px;
+    }
+    .form {
+        height: fit-content;
         max-width: 100%;
         width: 100%;
+        overflow: initial;
+        overscroll-behavior-y: initial;
+        scrollbar-width: initial;
     }
-    .navigationArea{
+
+    .navigationArea {
         display: none;
     }
 
@@ -269,7 +255,7 @@
         width: 100%;
     }
 
-    .formFotter{
+    .formFotter {
         justify-content: flex-end;
     }
 

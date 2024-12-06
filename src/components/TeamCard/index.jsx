@@ -9,9 +9,9 @@ export default function TeamCard({ data }) {
     return (
         <div className={styles.card}>
             <div className={styles.cardImg}>
-                <a draggable="false">
+                <b draggable="false">
                     <img draggable="false" src={data.image} alt={data.title} />
-                </a>
+                </b>
             </div>
             <div className={styles.cardMain}>
                 <div className={styles.cardCategories}>

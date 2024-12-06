@@ -1,0 +1,38 @@
+.disActivBtn {
+    display: flex;
+    padding: 6px 8px 4px 12px;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    border-radius: 8px;
+    border: 1px solid #0038FF;
+    background-color: transparent;
+    color: #0038FF;
+    font-family: "AtypText-regular";
+    font-size: 16px;
+    letter-spacing: -0.32px;
+    text-transform: uppercase;
+}
+
+.activBtn {
+    display: flex;
+    padding: 6px 8px 4px 12px;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    border-radius: 8px;
+    border: 1px solid #0038FF;
+    background: rgba(35, 35, 35, 0.08);
+    color: #0038FF;
+    font-family: "AtypText-regular";
+    font-size: 16px;
+    letter-spacing: -0.32px;
+    text-transform: uppercase;
+    background: rgba(0, 56, 255, 0.08);
+}
+
+.disActivBtn img {
+    margin-bottom: 3px;
+    height: 16px;
+    width: 16px;
+}

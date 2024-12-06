@@ -14,14 +14,14 @@
     display: flex;
 }
 
-.cardImg a {
+.cardImg b {
     text-decoration: none;
     width: 100%;
     height: 100%;
     display: flex;
 }
 
-.cardImg a img {
+.cardImg b img {
     width: 100%;
     height: 100%;
     transition: border-radius 0.3s ease, transform 0.3s ease;

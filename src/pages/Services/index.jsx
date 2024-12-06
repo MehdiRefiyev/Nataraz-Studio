@@ -1,10 +1,10 @@
 import React from 'react'
 import styles from "../Services/Services.module.css";
 import { ContentTitle } from '../../components/ContentTitle';
-import AnimationWrapper from '../../ui-components/AnimationWrapper/index.tsx';
-import ServicesExamples from '../../components/ServicesExamples/index.jsx';
-import Process from '../../components/Process/index.jsx';
-import Footer from '../../components/Footer/index.jsx';
+import AnimationWrapper from '../../ui-components/AnimationWrapper';
+import ServicesExamples from '../../components/ServicesExamples';
+import Process from '../../components/Process';
+import Footer from '../../components/Footer';
 
 function Services() {
 
