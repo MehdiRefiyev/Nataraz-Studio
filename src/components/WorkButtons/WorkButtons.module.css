@@ -1,6 +1,7 @@
 .disActivBtn {
     display: flex;
-    padding: 6px 8px 4px 12px;
+    flex-wrap: nowrap;
+    padding: 6px 10px 4px 10px;
     justify-content: center;
     align-items: center;
     gap: 6px;
@@ -12,10 +13,12 @@
     font-size: 16px;
     letter-spacing: -0.32px;
     text-transform: uppercase;
+    white-space: nowrap
 }
 
 .activBtn {
     display: flex;
+    flex-wrap: nowrap;
     padding: 6px 8px 4px 12px;
     justify-content: center;
     align-items: center;
@@ -29,6 +32,7 @@
     letter-spacing: -0.32px;
     text-transform: uppercase;
     background: rgba(0, 56, 255, 0.08);
+    white-space: nowrap
 }
 
 .disActivBtn img {
