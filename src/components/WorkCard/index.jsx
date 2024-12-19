@@ -1,14 +1,16 @@
 import React from 'react'
 import styles from './WorkCard.module.css'
+import { Link } from 'react-router-dom';
 
 
 export default function WorkCard({ data }) {
+
     return (
         <div className={styles.card}>
             <div className={styles.cardImg}>
-                <a href={data.link} draggable="false">
+                <Link to={`/workInner/${data.id}`} draggable="false">
                     <img draggable="false" src={data.image} alt={data.title} />
-                </a>
+                </Link>
             </div>
             <div className={styles.cardMain}>
                 <div className={styles.cardCategories}>

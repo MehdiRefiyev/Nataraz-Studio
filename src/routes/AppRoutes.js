@@ -10,6 +10,8 @@ import Contact from '../pages/Contact';
 import About from '../pages/About';
 import Blog from '../pages/Blog';
 import Header from '../components/Header';
+import WorkInner from '../pages/WorkInner';
+import BlogInner from '../pages/BlogInner';
 
 const AppRoutes = () => {
   const routes = useRoutes([
@@ -49,6 +51,18 @@ const AppRoutes = () => {
         <Blog />
       ),
     },
+    {
+      path: '/workInner/:id',
+      element: (
+        <WorkInner />
+      ),
+    },
+    {
+      path: '/blogInner/:id',
+      element: (
+        <BlogInner />
+      ),
+    }
   ]);
 
   return <LenisProvider>

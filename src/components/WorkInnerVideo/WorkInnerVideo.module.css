@@ -1,0 +1,15 @@
+.videoContainer{
+    width: 100%;
+    display: flex;
+    max-height: 783px;
+    flex-wrap: nowrap;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.videoContainer video {
+    height: 100%;
+    object-fit: cover; 
+    max-width: 100%;    
+    -webkit-object-fit: cover; /* Safari-specific prefix */
+}

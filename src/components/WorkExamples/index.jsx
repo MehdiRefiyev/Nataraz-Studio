@@ -20,7 +20,7 @@ let fakeData = [
     image: cardImg,
     categories: ["branding", "Art direction"],
     name: "Solar",
-    date: 2024,
+    date: 2023,
     title: "card image carpa diyem",
     link: "https://landing.ant.design/",
   },
@@ -42,6 +42,15 @@ let fakeData = [
     title: "card image carpa diyem",
     link: "https://landing.ant.design/",
   },
+  {
+    id: 5,
+    image: cardImg,
+    categories: ["branding", "Art direction"],
+    name: "Solar",
+    date: 2025,
+    title: "card image carpa diyem",
+    link: "https://landing.ant.design/",
+  }
 ];
 
 export function WorkExamples() {
@@ -79,7 +88,7 @@ export function WorkExamples() {
         dragConstraints={isOverflowing ? { left: -dragConstraintLeft, right: 0 } : {}}
         style={{ display: "flex" }}
       >
-        {fakeData.map((data, index) => (
+        {fakeData.slice(-4).map((data, index) => (
           <motion.div
             key={data.id}
             className={styles.exampleCard}

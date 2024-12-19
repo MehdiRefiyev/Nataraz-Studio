@@ -49,6 +49,10 @@
 }
 
 @media (max-width: 425px) {
+    .examplesContainer {
+        margin-top: 32px;
+    }
+
     .exampleCard {
         width: 300px;
         min-height: 325px;

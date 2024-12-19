@@ -2,7 +2,6 @@ import React, { useRef, useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import styles from "./BlogExamples.module.css";
 import BlogCard from "../BlogCard";
-
 import blogImg from "../../assets/images/png/blogImg.png";
 
 let fakeData = [
@@ -17,7 +16,7 @@ let fakeData = [
     id: 2,
     image: blogImg,
     categories: ["branding", "Art direction"],
-    title: "The complete guide to cross-cultural design",
+    title: "The second guide to cross-cultural design",
     link: "https://landing.ant.design/",
   },
   {
@@ -27,6 +26,13 @@ let fakeData = [
     title: "The complete guide to cross-cultural design",
     link: "https://landing.ant.design/",
   },
+  {
+    id: 4,
+    image: blogImg,
+    categories: ["branding", "Art direction"],
+    title: "The mehdi new one cross-cultural design",
+    link: "https://landing.ant.design/",
+  }
 ];
 
 export function BlogExamples() {
@@ -55,7 +61,7 @@ export function BlogExamples() {
       }
     }
   }, []);
-  
+
   return (
     <div className={styles.examplesContainer} ref={containerRef}>
       <motion.div
@@ -66,13 +72,13 @@ export function BlogExamples() {
         }
         style={{ display: "flex" }}
       >
-        {[...Array(3)].map((_, index) => (
+        {fakeData.slice(-3).map((data, index) => (
           <motion.div
-            key={index}
+            key={data.id}
             className={styles.exampleCard}
             ref={index === 0 ? cardRef : null} // Assign ref only to the first card
           >
-            <BlogCard data={fakeData[index]} />
+            <BlogCard data={data} />
           </motion.div>
         ))}
       </motion.div>

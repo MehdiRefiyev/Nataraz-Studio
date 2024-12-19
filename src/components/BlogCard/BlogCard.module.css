@@ -4,7 +4,7 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 8px;
+    gap: 16px;
     cursor: pointer;
 }
 
@@ -33,12 +33,13 @@
     width: 100%;
     display: flex;
     flex-direction: column;
-    gap: 6px;
+    gap: 8px;
 }
 
 .cardCategories {
     display: flex;
     flex-wrap: wrap;
+    gap: 8px;
 }
 
 .cardCategories .categoriDiv {
@@ -52,8 +53,15 @@
 }
 
 .cardCategories .categoriDiv span {
+    display: inline-flex;
+    height: 13.6px;
     font-size: 20px;
-    margin: 0 8px;
+    margin-left: 8px;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: nowrap;
+    padding-bottom: 1px;
+    box-sizing: border-box;
 }
 .cardCategories .categoriDiv:last-child span{
     display: none;
@@ -71,6 +79,11 @@
     font-family: "AtypText-regular";
     font-size: 28px;
     line-height: 120%;
+    width: 100%;
+    display: inline-block;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+    hyphens: auto;
 }
 
 .cardInfo p {

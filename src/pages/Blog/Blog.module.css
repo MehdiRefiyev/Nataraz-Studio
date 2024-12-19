@@ -1,0 +1,55 @@
+.titleConatiner{
+    margin-top: 32px;
+}
+
+.examplesContainer {
+    display: flex;
+    user-select: none;
+    margin: 36px 0px 24px 0px;
+    position: relative;
+    overflow-x: hidden;
+}
+
+.cardsWrapper {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.exampleCard {
+    width: fit-content;
+    min-height: 28px;
+    display: flex;
+}
+
+/* Dragging styles when on smaller screens (for mobile view) */
+@media (max-width: 1320px) {
+    .cardsWrapper {
+        user-select: none;
+    }
+
+    .cardsWrapper:active {
+        cursor: grabbing;
+    }
+}
+
+@media (max-width: 1010px) {
+    .examplesContainer {
+        cursor: grab;
+        margin-bottom: 64px;
+    }
+    .cardsWrapper {
+        flex-wrap: nowrap;
+        padding-right: 5px;
+    }
+}
+
+@media (max-width: 992px){
+    .titleConatiner{
+        margin-top: 48px;
+    }
+    .examplesContainer {
+        margin-bottom: 16px;
+        margin-top: 26px;
+    }
+}
