@@ -6,23 +6,91 @@ import WorkInnerVideo from "../../components/WorkInnerVideo";
 
 import natarazVideoFake from '../../assets/video/natarazVideo.mp4'; //bu silinecek Api gelende 
 import TextArea from "../../components/TextArea";
+import WorkGallery from "../../components/WorkGallery";
+
+import fullImg from '../../assets/images/png/fullSCworkInnerPhoto.png'; //bu silinecek Api gelende 
+import firstPartImg from '../../assets/images/png/partSCworkInnerPhoto.png'; //bu silinecek Api gelende 
+import secondPartImg from '../../assets/images/png/partSCworkinnerSECOND.png' //bu silinecek Api gelende 
+import Footer from "../../components/Footer";
+
+import SwiperComponent from "../../components/SwiperComponent";
+
 
 let fakeObj = {
-  services: ['Brand identity' , 'Brand guidelines'],
-  contributors : ['Avaz Jafarov' , 'Avaz Jafarov']
+  services: ['Brand identity', 'Brand guidelines'],
+  contributors: ['Avaz Jafarov', 'Avaz Jafarov']
 }
 
 let fakeArrOne = [
   {
-    name : 'Brand',
+    name: 'Brand',
     description: 'Huseynov Design crafts stylish, functional spaces, combining modern aesthetics with practicality. They deliver custom interior and exterior designs tailored to client needs.'
   },
   {
-    name : `Task`,
-    description: `We redefined Huseynov Design's brand, making modern design accessible and practical. With a focus on 'transformation,' we crafted a visual language that blends creativity with functionality.` 
+    name: `Task`,
+    description: `We redefined Huseynov Design's brand, making modern design accessible and practical. With a focus on 'transformation,' we crafted a visual language that blends creativity with functionality.`
   }
 ];
 
+
+let fakegallery = [
+  {
+    id: 1,
+    individual: [fullImg],
+    multitude:[secondPartImg, firstPartImg]
+  },
+  {
+    id: 2,
+    individual: [fullImg],
+    multitude: []
+  },
+  {
+    id: 3,
+    individual: [],
+    multitude: [secondPartImg, firstPartImg]
+  },
+  {
+    id: 4,
+    individual: [],
+    multitude: []
+  },
+  {
+    id: 5,
+    individual: [fullImg],
+    multitude: []
+  }
+]
+
+let fakeImgcollection = [
+  {
+    id : 1,
+    image: fullImg
+  },
+  {
+    id : 2,
+    image: secondPartImg
+  },
+  {
+    id : 3,
+    image: firstPartImg
+  },
+  {
+    id : 4,
+    image: secondPartImg
+  },
+  {
+    id : 5,
+    image: firstPartImg
+  },
+  {
+    id : 6,
+    image: secondPartImg
+  },
+  {
+    id : 7,
+    image: fullImg
+  }
+]
 
 function WorkInner() {
   const { id } = useParams(); // Extract ID from the URL
@@ -56,31 +124,29 @@ function WorkInner() {
   if (loading) return <p>Loading...</p>; // Show a loading state
   if (error) return <p>Error: {error}</p>; // Show an error if fetching fails
 
+  console.log(data);
+
   return (
     <>
-      {/* <h1>{data.id}</h1> */}
-
       <Heading text={"Huseynov Design"} maxWidth={1200} />
 
-      <WorkInnerInfo data = {fakeObj}/>
+      <WorkInnerInfo data={fakeObj} />
 
-      <WorkInnerVideo data = {natarazVideoFake} />
+      <WorkInnerVideo data={natarazVideoFake} />
 
-      <TextArea data={fakeArrOne}/>
+      <TextArea data={fakeArrOne} />
 
-      {/* <TextArea />  bunu her yer ucun modifiye eleki gelen api text dataya gore deyissin bax ozude
-      haralarda istifade olunur ve check ele ki sonda duz isleyir yoxsa yox hem gorunus olaraq butun device-lerde ve funksianiliqinda yoxla
-      ve bezi case-lerede mesel text dehset cox olsa ve sayre meselere */}
+      <WorkGallery data={fakegallery} />
 
-      
+      <SwiperComponent data = {fakeImgcollection}/>
+
+      <Footer />
 
     </>
   );
 }
 
 export default WorkInner;
-
-//<Footer />
 
 /* <img src={data.image} alt={data.name} />
       <p>{data.description}</p>

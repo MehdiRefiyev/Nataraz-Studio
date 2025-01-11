@@ -1,0 +1,47 @@
+.customSwiper {
+  width: 100%;
+  margin:48px 0px;
+  user-select: none;
+}
+
+.customSwiperWrapper{
+  align-items: center;
+}
+
+.customSwiperSlide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 428px;
+  max-width: 570px;
+  /* transition: height 1s ease; */
+}
+.customSwiperSlide img{
+    height: 100%;
+    width: 100%;
+}
+
+.customSwiperSlide.swiper-slide-active {
+  height: 513px;
+  width: 684px !important;
+}
+
+
+.customSwiperButtonNext,
+.customSwiperButtonPrev {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.customSwiperButtonNext {
+  right: 20px;
+}
+
+.customSwiperButtonPrev {
+  left: 20px;
+}
