@@ -1,0 +1,54 @@
+.preloaderContainer {
+    width: 100%;
+    height: 100vh;
+    background: #0038FF;
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    flex-direction: column;
+    justify-content: center;
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 1000;
+}
+
+.preloaderContainer .preloaderImg {
+    position: relative;
+    width: 833.3px;
+    height: 583.3px;
+    animation: rotate-infinite 5s linear infinite;
+    user-select: none;
+}
+
+@keyframes rotate-infinite {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (max-width: 1100px) {
+    .preloaderContainer .preloaderImg {
+        width: 625px;
+        height: 437.5px;
+    }
+}
+
+@media (max-width: 650px) {
+    .preloaderContainer .preloaderImg {
+        width: 500px;
+        height: 350px;
+    }
+}
+
+
+@media (max-width: 500px) {
+    .preloaderContainer .preloaderImg {
+        width: 416.6px;
+        height: 291.6px;
+    }
+}

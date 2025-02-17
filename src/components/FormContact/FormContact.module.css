@@ -1,13 +1,12 @@
 .container {
     display: flex;
     justify-content: space-between;
-    padding: 48px 0px;
-    height: calc(100vh - 257px);
+    padding-top: 48px;
     box-sizing: border-box;
-    /* overflow: auto; */
 }
 
 .navigationArea {
+    height: calc(100vh - 357px);
     display: flex;
     flex-direction: column;
     justify-content: flex-end;
@@ -58,45 +57,13 @@
     text-decoration: none;
 }
 
-/*scroll css start*/
 .form {
     height: 100%;
     display: flex;
     max-width: 684px;
     flex-direction: column;
-    overflow-y: auto;
-    overscroll-behavior-y: contain;
-
-    /* position: relative; */
-    /* overflow-x: hidden; */
-
-    /* overflow-y: scroll !important; */
-    /* touch-action: auto;
-    scroll-behavior: smooth;  */
-
-    /* flex-grow: 0;
-    flex-shrink: 0;
-    flex-basis: auto; */
-    /* -webkit-overflow-scrolling: touch; */
-    scrollbar-width: thin;
-    /* overscroll-behavior-y: auto; */
+    padding-bottom: 48px;
 }
-
-/* Hide scrollbar for Chrome, Safari and Opera */
-/* .form::-webkit-scrollbar {
-    display: none;
-} */
-
-/* Hide scrollbar for IE, Edge and Firefox */
-/* .form { */
-/* IE and Edge */
-/* -ms-overflow-style: none; */
-
-/* Firefox */
-/* scrollbar-width: none; */
-/* } */
-
-/*scroll css end*/
 
 .formHead {
     display: flex;
@@ -197,7 +164,6 @@
     color: #232323;
     border-bottom-color: #232323;
     padding-bottom: 12px;
-    /* resize: vertical; */
 }
 
 .formMain .aboutUser::-webkit-scrollbar{
@@ -236,15 +202,12 @@
 @media (max-width: 992px) {
     .container{
         height: 100%;
-        padding-bottom: 40px;
     }
     .form {
         height: fit-content;
         max-width: 100%;
         width: 100%;
-        overflow: initial;
-        overscroll-behavior-y: initial;
-        scrollbar-width: initial;
+        padding-bottom: 40px;
     }
 
     .navigationArea {

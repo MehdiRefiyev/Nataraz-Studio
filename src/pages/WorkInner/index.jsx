@@ -14,6 +14,7 @@ import secondPartImg from '../../assets/images/png/partSCworkinnerSECOND.png' //
 import Footer from "../../components/Footer";
 
 import SwiperComponent from "../../components/SwiperComponent";
+import Preloader from "../../components/Preloader";
 
 
 let fakeObj = {
@@ -114,20 +115,21 @@ function WorkInner() {
       } catch (err) {
         setError(err.message);
       } finally {
-        setLoading(false);
+        setTimeout( () => setLoading(false)  , 3000)
       }
     };
 
     fetchData();
   }, [id]);
 
-  if (loading) return <p>Loading...</p>; // Show a loading state
-  if (error) return <p>Error: {error}</p>; // Show an error if fetching fails
+  if (loading) return <Preloader />; // Show a loading state
+  if (error) return <Preloader />; // Show an error if fetching fails
 
   console.log(data);
 
   return (
     <>
+
       <Heading text={"Huseynov Design"} maxWidth={1200} />
 
       <WorkInnerInfo data={fakeObj} />
@@ -136,9 +138,9 @@ function WorkInner() {
 
       <TextArea data={fakeArrOne} />
 
-      <WorkGallery data={fakegallery} />
-
       <SwiperComponent data = {fakeImgcollection}/>
+
+      <WorkGallery data={fakegallery} />
 
       <Footer />
 

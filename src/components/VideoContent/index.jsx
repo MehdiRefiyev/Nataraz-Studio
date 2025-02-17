@@ -9,38 +9,44 @@ export function VideoContent() {
 
     const { data, loading } = useContext(DataContext);
 
+    console.log(data);
+
+
+    let renderUi = () =>{
+
+        if(loading === false){
+
+            if(data.videoData === undefined) {
+                return  <video autoPlay loop muted>
+                            <source type="video/mp4" src={natarazVideoFake} />
+                            Your browser does not support the video tag.
+                        </video>
+            }
+            else{
+                console.log(data.videoData); //
+                
+                return  <video autoPlay loop muted>
+                            <source type="video/mp4" src={data.videoData[0]} />  
+                            {/* bura bir daha Api gelende bax   */}
+                            Your browser does not support the video tag.
+                        </video>
+            }
+
+        }
+        else{
+            return  <video autoPlay loop muted>
+                        <source type="video/mp4" src={natarazVideoFake} />
+                        Your browser does not support the video tag.
+                    </video>
+        }
+    }
+
     // if(!loading && !data.videoData) return <div>...Loading</div>
     
     return (
 
         <div className={styles.videoContainer}>
-
-            {
-                loading === false ? (
-
-                    data.videoData === undefined ? 
-
-                    <video autoPlay loop muted>
-                        <source type="video/mp4" src={natarazVideoFake} />
-                        Your browser does not support the video tag.
-                    </video>
-
-                    :
-
-                    <video autoPlay loop muted>
-                        <source type="video/mp4" src={data.videoData[0].file} />
-                        Your browser does not support the video tag.
-                    </video>
-                    
-                )
-                :
-                (
-                    <video autoPlay loop muted>
-                        <source type="video/mp4" src={natarazVideoFake} />
-                        Your browser does not support the video tag.
-                    </video>
-                )
-            }
+            {renderUi()}
         </div>
     )
 }

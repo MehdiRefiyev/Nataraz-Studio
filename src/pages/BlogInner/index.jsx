@@ -1,5 +1,11 @@
 import React, { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
+import Preloader from "../../components/Preloader";
+import { RelatedBlogs } from "../../components/RelatedBlogs";
+import styles from './BlogInner.module.css'
+import { NavLink } from 'react-router-dom'
+import Footer from "../../components/Footer";
+
 
 function BlogInner() {
   const { id } = useParams(); // Extract ID from the URL
@@ -23,26 +29,36 @@ function BlogInner() {
       } catch (err) {
         setError(err.message);
       } finally {
-        setLoading(false);
+        setTimeout(() => setLoading(false), 3000)
       }
     };
 
     fetchData();
   }, [id]);
 
-  if (loading) return <p>Loading...</p>; // Show a loading state
-  if (error) return <p>Error: {error}</p>; // Show an error if fetching fails
+  if (loading) return <Preloader />; // Show a loading state
+  if (error) return <Preloader />; // Show an error if fetching fails
 
   return (
-    <div>
-      <h1>{data.id}</h1>
-    </div>
+    <>
+      <div>
+        <h1>{data.id}</h1>
+        <div className={styles.titleContainer}>
+          <h1 className={styles.articles}>Related Articles</h1>
+          <h1 className={styles.articlesRes}>Related</h1>
+          <NavLink to='/blog' className={styles.contentLink}>See more</NavLink>
+        </div>
+
+        <RelatedBlogs />
+      </div>
+
+      <Footer />
+    </>
+
   );
 }
 
 export default BlogInner;
-
-//<Footer />
 
 /* <img src={data.image} alt={data.name} />
       <p>{data.description}</p>

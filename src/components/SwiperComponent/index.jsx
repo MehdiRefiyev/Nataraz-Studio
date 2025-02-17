@@ -15,20 +15,13 @@ const SwiperComponent = ({ data }) => {
     }
 
     swiperInstanceRef.current = new Swiper(swiperRef.current, {
-      slidesPerView: 3,
-      direction: getDirection(),
+      // slidesPerView: 3,
+      slidesPerView: 2,
       loop: true,  // Enable infinite loop
-      loopedSlides: slideLength,  // Ensure seamless looping
       centeredSlides: true,  // Start with the slide centered
-      initialSlide: 0,       // Start at the first slide
+      centerInsufficientSlides: true, // Центрировать даже если слайдов мало
       spaceBetween: 24, 
-      observer: true,
-      observeParents: true,
     });
-
-    function getDirection() {
-      return window.innerWidth <= 760 ? 'vertical' : 'horizontal';
-    }
 
     return () => {
       if (swiperInstanceRef.current) {

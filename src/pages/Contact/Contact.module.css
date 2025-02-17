@@ -1,0 +1,11 @@
+@media (max-width: 1200px) {
+    .titleContainer div div {
+        font-size: 88px;
+    }
+}
+
+@media (max-width: 992px) {
+    .titleContainer div div {
+        font-size: 48px;
+    }
+}

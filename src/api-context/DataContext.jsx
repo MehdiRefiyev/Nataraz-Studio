@@ -12,7 +12,7 @@ export function DataProvider({ children }) {
     useEffect(() => {
         async function fetchData() {
             try {
-                const authHeader = 'Basic ' + btoa('shinataraz:12345shi'); // Создаем заголовок авторизации
+                const authHeader = 'Basic ' + btoa('nataraz_admin:15faebdf0871c972305a'); //shinataraz:12345shi Создаем заголовок авторизации
                 
                 // Выполняем параллельные запросы с авторизацией         (axios instance elave eleyersen)
                 const [videoResponse, partnerResponse] = await Promise.all([
